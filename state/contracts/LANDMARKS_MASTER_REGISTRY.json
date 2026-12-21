@@ -1,0 +1,4247 @@
+{
+  "schema_version": "4.2.0-true-gis-obb-aligned",
+  "total_landmarks": 122,
+  "corrupt_skipped": [],
+  "unanchored_skipped": [],
+  "landmarks": [
+    {
+      "id": "ab_tower_le_lai",
+      "name": "AB Tower (76A Lê Lai)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S01",
+      "x": -497.73,
+      "z": 1028.32,
+      "ground_y": 7.065,
+      "plinth_offset": -0.5,
+      "height_m": 114.0,
+      "glb_name": "ab_tower_le_lai.glb",
+      "glb_rel": "cbd_skyscrapers/ab_tower_le_lai.glb",
+      "size_bytes": 36508,
+      "triangles": 10372,
+      "is_world_baked": false,
+      "cutout_radius_m": 33.1,
+      "span_m": [
+        47.7,
+        41.5
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 10.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        25.4,
+        22.2,
+        0.0
+      ]
+    },
+    {
+      "id": "bao_tang_chung_tich",
+      "name": "LM Bảo tàng Chứng tích Chiến tranh",
+      "ring": "WAVE_2",
+      "tile_id": "T_E00_S00",
+      "x": -751.66,
+      "z": 30.88,
+      "ground_y": 11.7,
+      "plinth_offset": -0.5,
+      "height_m": 18.0,
+      "glb_name": "bao_tang_chung_tich.glb",
+      "glb_rel": "heritage_q1/bao_tang_chung_tich.glb",
+      "size_bytes": 2207028,
+      "triangles": 1658,
+      "is_world_baked": false,
+      "cutout_radius_m": 47.5,
+      "span_m": [
+        65.7,
+        64.5
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        34.4,
+        33.8,
+        0.0
+      ]
+    },
+    {
+      "id": "bao_tang_lich_su_tcv",
+      "name": "LM Bảo tàng Lịch sử TP.HCM",
+      "ring": "WAVE_2",
+      "tile_id": "T_E00_S00",
+      "x": 620.5,
+      "z": -911.6,
+      "ground_y": 12.0,
+      "plinth_offset": -0.5,
+      "height_m": 22.0,
+      "glb_name": "bao_tang_lich_su_tcv.glb",
+      "glb_rel": "heritage_q1/bao_tang_lich_su_tcv.glb",
+      "size_bytes": 2206028,
+      "triangles": 3420,
+      "is_world_baked": false,
+      "cutout_radius_m": 57.4,
+      "span_m": [
+        78.6,
+        79.6
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        40.8,
+        41.3,
+        0.0
+      ]
+    },
+    {
+      "id": "bao_tang_my_thuat",
+      "name": "LM Bảo tàng Mỹ thuật TP.HCM (Nhà chú Hỏa)",
+      "ring": "WAVE_2",
+      "tile_id": "T_E00_S01",
+      "x": 22.87,
+      "z": 1093.33,
+      "ground_y": 7.656,
+      "plinth_offset": -0.5,
+      "height_m": 20.0,
+      "glb_name": "bao_tang_my_thuat.glb",
+      "glb_rel": "heritage_q1/bao_tang_my_thuat.glb",
+      "size_bytes": 2199156,
+      "triangles": 6936,
+      "is_world_baked": false,
+      "cutout_radius_m": 47.7,
+      "span_m": [
+        47.9,
+        78.9
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 4.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        25.4,
+        41.0,
+        0.0
+      ]
+    },
+    {
+      "id": "bao_tang_tphcm_gia_long",
+      "name": "LM Bảo tàng TP.HCM (Dinh Gia Long)",
+      "ring": "WAVE_2",
+      "tile_id": "T_E00_S00",
+      "x": 73.94,
+      "z": 427.38,
+      "ground_y": 9.623,
+      "plinth_offset": -0.5,
+      "height_m": 22.0,
+      "glb_name": "bao_tang_tphcm_gia_long.glb",
+      "glb_rel": "heritage_q1/bao_tang_tphcm_gia_long.glb",
+      "size_bytes": 52580,
+      "triangles": 10134,
+      "is_world_baked": false,
+      "cutout_radius_m": 55.3,
+      "span_m": [
+        74.7,
+        77.4
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        38.9,
+        40.2,
+        0.0
+      ]
+    },
+    {
+      "id": "ben_nha_rong",
+      "name": "Bến Nhà Rồng",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S01",
+      "x": 815.0,
+      "z": 1280.0,
+      "ground_y": 1.35,
+      "plinth_offset": -0.35,
+      "height_m": 18.5,
+      "glb_name": "ben_nha_rong.glb",
+      "glb_rel": "heritage_q1/ben_nha_rong.glb",
+      "size_bytes": 2329048,
+      "triangles": 6182,
+      "is_world_baked": false,
+      "cutout_radius_m": 32.9,
+      "span_m": [
+        45.5,
+        43.2
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      },
+      "obb_cutout": [
+        24.2,
+        23.1,
+        0.0
+      ]
+    },
+    {
+      "id": "benh_vien_fv_tam_duc",
+      "name": "Bệnh viện FV Pháp – Việt & Bệnh viện Tim Tâm Đức (4–6 Nguyễn Lương Bằng,",
+      "ring": "RING_1",
+      "tile_id": "T_E01_S03",
+      "x": 2144.29,
+      "z": 5307.59,
+      "ground_y": 4.005,
+      "plinth_offset": -0.5,
+      "height_m": 28.0,
+      "glb_name": "benh_vien_fv_tam_duc.glb",
+      "glb_rel": "south_and_aviation/benh_vien_fv_tam_duc.glb",
+      "size_bytes": 2218976,
+      "triangles": 8912,
+      "is_world_baked": false,
+      "cutout_radius_m": 44.4,
+      "span_m": [
+        76.0,
+        40.0
+      ],
+      "rotation_y": -2.5936,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.04,
+        "water_overlap_pct": 0.0,
+        "shift_m": 8.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        39.5,
+        21.5,
+        -2.5936
+      ]
+    },
+    {
+      "id": "benh_vien_nhi_dong_2",
+      "name": "Bệnh viện Nhi Đồng 2 — Kiến trúc Pháp (Viện Quân y Grall — 14 Lý Tự Trọn",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 360.0,
+      "z": -120.0,
+      "ground_y": 12.0,
+      "plinth_offset": -0.5,
+      "height_m": 20.0,
+      "glb_name": "benh_vien_nhi_dong_2.glb",
+      "glb_rel": "heritage_q1/benh_vien_nhi_dong_2.glb",
+      "size_bytes": 128304,
+      "triangles": 23148,
+      "is_world_baked": false,
+      "cutout_radius_m": 60.4,
+      "span_m": [
+        83.5,
+        83.1
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        43.2,
+        43.0,
+        0.0
+      ]
+    },
+    {
+      "id": "benh_vien_tu_du",
+      "name": "Bệnh viện Từ Dũ — Khối Sản Trung tâm (284 Cống Quỳnh & 191 Nguyễn Thị Mi",
+      "ring": "RING_1",
+      "tile_id": "T_W01_S01",
+      "x": -1636.81,
+      "z": 1392.89,
+      "ground_y": 9.671,
+      "plinth_offset": -0.5,
+      "height_m": 48.0,
+      "glb_name": "benh_vien_tu_du.glb",
+      "glb_rel": "heritage_q1/benh_vien_tu_du.glb",
+      "size_bytes": 875044,
+      "triangles": 32768,
+      "is_world_baked": false,
+      "cutout_radius_m": 52.1,
+      "span_m": [
+        73.9,
+        69.2
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 12.7,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        38.5,
+        36.1,
+        0.0
+      ]
+    },
+    {
+      "id": "bitexco_financial_tower",
+      "name": "Bitexco Financial Tower",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 599.38,
+      "z": 875.44,
+      "ground_y": 7.728,
+      "plinth_offset": -0.5,
+      "height_m": 262.5,
+      "glb_name": "bitexco_financial_tower.glb",
+      "glb_rel": "cbd_skyscrapers/bitexco_financial_tower.glb",
+      "size_bytes": 1989304,
+      "triangles": 6760,
+      "is_world_baked": false,
+      "cutout_radius_m": 51.9,
+      "span_m": [
+        75.2,
+        67.2
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        39.1,
+        35.1,
+        0.0
+      ]
+    },
+    {
+      "id": "buu_dien_trung_tam",
+      "name": "Bưu điện Trung tâm TP.HCM",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 114.0,
+      "z": -22.5,
+      "ground_y": 12.0,
+      "plinth_offset": -0.5,
+      "height_m": 21.0,
+      "glb_name": "buu_dien_trung_tam.glb",
+      "glb_rel": "heritage_q1/buu_dien_trung_tam.glb",
+      "size_bytes": 1569336,
+      "triangles": 3472,
+      "is_world_baked": false,
+      "cutout_radius_m": 57.2,
+      "span_m": [
+        78.7,
+        78.9
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        40.9,
+        41.0,
+        0.0
+      ]
+    },
+    {
+      "id": "cangio_mangrove_biosphere",
+      "name": "Khu Dự trữ Sinh quyển Rừng Sác Cần Giờ – Vàm Sát, Đảo Khỉ & Cầu Dân Xây",
+      "ring": "RING_3",
+      "tile_id": "T_E10_S20",
+      "x": 19492.8,
+      "z": 40243.0,
+      "ground_y": 4.0,
+      "plinth_offset": -0.35,
+      "height_m": 38.0,
+      "glb_name": "cangio_mangrove_biosphere.glb",
+      "glb_rel": "ring2_outer/cangio_mangrove_biosphere.glb",
+      "size_bytes": 1109588,
+      "triangles": 46520,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        2640.0,
+        2100.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      }
+    },
+    {
+      "id": "cangio_superport",
+      "name": "Siêu Cảng Trung chuyển Quốc tế Cần Giờ & Khu Neo đậu Cù lao Con Chó (7,2",
+      "ring": "RING_3",
+      "tile_id": "T_E14_S16",
+      "x": 27878.3,
+      "z": 32614.1,
+      "ground_y": 4.0,
+      "plinth_offset": -0.35,
+      "height_m": 118.0,
+      "glb_name": "cangio_superport.glb",
+      "glb_rel": "ring2_outer/cangio_superport.glb",
+      "size_bytes": 1264232,
+      "triangles": 41984,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        7490.0,
+        1705.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      }
+    },
+    {
+      "id": "catlai_port_south",
+      "name": "Cảng Quốc tế Tân Cảng Cát Lái & Khu Nam",
+      "ring": "RING_2",
+      "tile_id": "T_E05_S01",
+      "x": 10021.6,
+      "z": 2354.5,
+      "ground_y": 1.4,
+      "plinth_offset": -0.2,
+      "height_m": 113.2,
+      "glb_name": "catlai_port_south.glb",
+      "glb_rel": "ring2_outer/catlai_port_south.glb",
+      "size_bytes": 710328,
+      "triangles": 10920,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        3771.0,
+        3413.8
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      }
+    },
+    {
+      "id": "cau_anh_sao",
+      "name": "Cầu Ánh Sao Phú Mỹ Hưng",
+      "ring": "RING_1",
+      "tile_id": "T_E01_S03",
+      "x": 2172.429,
+      "z": 6073.369,
+      "ground_y": 0.0,
+      "plinth_offset": 0.0,
+      "height_m": 12.0,
+      "glb_name": "cau_anh_sao.glb",
+      "glb_rel": "bridges/cau_anh_sao.glb",
+      "size_bytes": 652508,
+      "triangles": 5396,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        177.9,
+        149.6
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BRIDGE",
+        "passed": true,
+        "angle_error_deg": 0.0,
+        "gis_aligned": true
+      }
+    },
+    {
+      "id": "cau_ba_son",
+      "name": "Cầu Ba Son (Thủ Thiêm 2)",
+      "ring": "RING_1",
+      "tile_id": "T_E01_S00",
+      "x": 1151.703,
+      "z": -15.803,
+      "ground_y": 0.0,
+      "plinth_offset": 0.0,
+      "height_m": 113.0,
+      "glb_name": "cau_ba_son.glb",
+      "glb_rel": "bridges/cau_ba_son.glb",
+      "size_bytes": 876324,
+      "triangles": 7246,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        331.4,
+        194.3
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BRIDGE",
+        "passed": true,
+        "angle_error_deg": 0.0,
+        "gis_aligned": true
+      }
+    },
+    {
+      "id": "cau_calmette",
+      "name": "LM Cầu Calmette (Nối Q1 – Q4)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S01",
+      "x": 269.655,
+      "z": 1599.895,
+      "ground_y": 0.0,
+      "plinth_offset": 0.0,
+      "height_m": 14.0,
+      "glb_name": "cau_calmette.glb",
+      "glb_rel": "bridges/cau_calmette.glb",
+      "size_bytes": 942844,
+      "triangles": 10164,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        142.5,
+        226.5
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BRIDGE",
+        "passed": true,
+        "angle_error_deg": 0.0,
+        "gis_aligned": true
+      }
+    },
+    {
+      "id": "cau_chu_y_q8",
+      "name": "Cầu Chữ Y (Di sản Giao thông 1938 — Cầu 3 Nhánh nối Quận 5 & Quận 8, TP.",
+      "ring": "RING_1",
+      "tile_id": "T_W01_S02",
+      "x": -1645.299,
+      "z": 3205.279,
+      "ground_y": 0.0,
+      "plinth_offset": 0.0,
+      "height_m": 14.0,
+      "glb_name": "cau_chu_y_q8.glb",
+      "glb_rel": "bridges/cau_chu_y_q8.glb",
+      "size_bytes": 692920,
+      "triangles": 8444,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        168.1,
+        168.1
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BRIDGE",
+        "passed": true,
+        "angle_error_deg": 0.0,
+        "gis_aligned": true
+      }
+    },
+    {
+      "id": "cau_kenh_te",
+      "name": "Cầu Kênh Tẻ — Trục Khánh Hội (Quận 4) – Nguyễn Hữu Thọ (Quận 7)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S02",
+      "x": 367.211,
+      "z": 3031.326,
+      "ground_y": 0.0,
+      "plinth_offset": 0.0,
+      "height_m": 18.0,
+      "glb_name": "cau_kenh_te.glb",
+      "glb_rel": "bridges/cau_kenh_te.glb",
+      "size_bytes": 946856,
+      "triangles": 8208,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        112.0,
+        264.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BRIDGE",
+        "passed": true,
+        "angle_error_deg": 0.0,
+        "gis_aligned": true
+      }
+    },
+    {
+      "id": "cau_khanh_hoi",
+      "name": "LM Cầu Khánh Hội & Nút giao Bến Vân Đồn (Cầu thép – bê tông 4 nhịp uốn c",
+      "ring": "WAVE_2",
+      "tile_id": "T_E00_S01",
+      "x": 735.042,
+      "z": 1192.983,
+      "ground_y": 0.0,
+      "plinth_offset": 0.0,
+      "height_m": 14.0,
+      "glb_name": "cau_khanh_hoi.glb",
+      "glb_rel": "bridges/cau_khanh_hoi.glb",
+      "size_bytes": 292820,
+      "triangles": 7904,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        172.2,
+        207.5
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BRIDGE",
+        "passed": true,
+        "angle_error_deg": 0.0,
+        "gis_aligned": true
+      }
+    },
+    {
+      "id": "cau_mong_heritage",
+      "name": "Cầu Móng (Di sản Kênh Bến Nghé 1894)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S01",
+      "x": 533.897,
+      "z": 1293.659,
+      "ground_y": 0.0,
+      "plinth_offset": 0.0,
+      "height_m": 14.5,
+      "glb_name": "cau_mong_heritage.glb",
+      "glb_rel": "bridges/cau_mong_heritage.glb",
+      "size_bytes": 587228,
+      "triangles": 4852,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        19.5,
+        139.5
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BRIDGE",
+        "passed": true,
+        "angle_error_deg": 0.0,
+        "gis_aligned": true
+      }
+    },
+    {
+      "id": "cau_nguyen_van_cu",
+      "name": "LM Cầu Nguyễn Văn Cừ (Ngã ba Kênh Tẻ – Tàu Hủ)",
+      "ring": "RING_1",
+      "tile_id": "T_W01_S01",
+      "x": -1244.041,
+      "z": 2959.383,
+      "ground_y": 0.0,
+      "plinth_offset": 0.0,
+      "height_m": 16.0,
+      "glb_name": "cau_nguyen_van_cu.glb",
+      "glb_rel": "bridges/cau_nguyen_van_cu.glb",
+      "size_bytes": 2163924,
+      "triangles": 19912,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        228.0,
+        260.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BRIDGE",
+        "passed": true,
+        "angle_error_deg": 0.0,
+        "gis_aligned": true
+      }
+    },
+    {
+      "id": "cau_ong_lanh",
+      "name": "Cầu Ông Lãnh & Nút giao Võ Văn Kiệt – Nguyễn Thái Học – Bến Vân Đồn – Ho",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S01",
+      "x": -59.861,
+      "z": 1811.476,
+      "ground_y": 0.0,
+      "plinth_offset": 0.0,
+      "height_m": 16.0,
+      "glb_name": "cau_ong_lanh.glb",
+      "glb_rel": "bridges/cau_ong_lanh.glb",
+      "size_bytes": 1632928,
+      "triangles": 16928,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        116.0,
+        216.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BRIDGE",
+        "passed": true,
+        "angle_error_deg": 0.0,
+        "gis_aligned": true
+      }
+    },
+    {
+      "id": "cau_phu_my",
+      "name": "Cầu Phú Mỹ",
+      "ring": "RING_1",
+      "tile_id": "T_E02_S02",
+      "x": 4962.797,
+      "z": 3846.43,
+      "ground_y": 0.0,
+      "plinth_offset": 0.0,
+      "height_m": 145.0,
+      "glb_name": "cau_phu_my.glb",
+      "glb_rel": "bridges/cau_phu_my.glb",
+      "size_bytes": 1001352,
+      "triangles": 8288,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        403.6,
+        505.7
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BRIDGE",
+        "passed": true,
+        "angle_error_deg": 0.0,
+        "gis_aligned": true
+      }
+    },
+    {
+      "id": "cau_sai_gon_1_2",
+      "name": "Cặp Cầu Sài Gòn 1 & 2 (10 Làn Xe) & Cầu Cạn Metro Số 1 (Nối Bình Thạnh –",
+      "ring": "RING_1",
+      "tile_id": "T_E02_N01",
+      "x": 3137.847,
+      "z": -2132.411,
+      "ground_y": 0.0,
+      "plinth_offset": 0.0,
+      "height_m": 18.0,
+      "glb_name": "cau_sai_gon_1_2.glb",
+      "glb_rel": "bridges/cau_sai_gon_1_2.glb",
+      "size_bytes": 915008,
+      "triangles": 11040,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        240.1,
+        88.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BRIDGE",
+        "passed": true,
+        "angle_error_deg": 0.0,
+        "gis_aligned": true
+      }
+    },
+    {
+      "id": "cau_thu_thiem_1",
+      "name": "LM Cầu Thủ Thiêm 1 (Nối Bình Thạnh – Thủ Thiêm)",
+      "ring": "RING_1",
+      "tile_id": "T_E01_S00",
+      "x": 2090.555,
+      "z": -698.882,
+      "ground_y": 0.0,
+      "plinth_offset": 0.0,
+      "height_m": 22.0,
+      "glb_name": "cau_thu_thiem_1.glb",
+      "glb_rel": "bridges/cau_thu_thiem_1.glb",
+      "size_bytes": 1100796,
+      "triangles": 11880,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        91.4,
+        308.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BRIDGE",
+        "passed": true,
+        "angle_error_deg": 0.0,
+        "gis_aligned": true
+      }
+    },
+    {
+      "id": "centec_tower_ntmk",
+      "name": "Centec Tower (72–74 Nguyễn Thị Minh Khai, Phường Võ Thị Sáu, Quận 3, TP.",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": -173.89,
+      "z": -314.59,
+      "ground_y": 12.0,
+      "plinth_offset": -0.5,
+      "height_m": 96.0,
+      "glb_name": "centec_tower_ntmk.glb",
+      "glb_rel": "cbd_skyscrapers/centec_tower_ntmk.glb",
+      "size_bytes": 1676624,
+      "triangles": 3996,
+      "is_world_baked": false,
+      "cutout_radius_m": 39.2,
+      "span_m": [
+        53.5,
+        53.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 4.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        28.2,
+        28.0,
+        0.0
+      ]
+    },
+    {
+      "id": "centric_ifc_one_saigon",
+      "name": "IFC One Saigon (Saigon One Tower — 34A Tôn Đức Thắng, góc Hàm Nghi – Võ ",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S01",
+      "x": 717.93,
+      "z": 1065.37,
+      "ground_y": 1.368,
+      "plinth_offset": -0.5,
+      "height_m": 195.0,
+      "glb_name": "centric_ifc_one_saigon.glb",
+      "glb_rel": "cbd_skyscrapers/centric_ifc_one_saigon.glb",
+      "size_bytes": 145944,
+      "triangles": 16520,
+      "is_world_baked": false,
+      "cutout_radius_m": 40.5,
+      "span_m": [
+        64.9,
+        43.4
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.03,
+        "water_overlap_pct": 0.0,
+        "shift_m": 9.5,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        34.0,
+        23.2,
+        0.0
+      ]
+    },
+    {
+      "id": "cho_ben_thanh",
+      "name": "Chợ Bến Thành",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": -103.3,
+      "z": 800.82,
+      "ground_y": 6.381,
+      "plinth_offset": -0.5,
+      "height_m": 28.5,
+      "glb_name": "cho_ben_thanh.glb",
+      "glb_rel": "heritage_q1/cho_ben_thanh.glb",
+      "size_bytes": 4136336,
+      "triangles": 3488,
+      "is_world_baked": false,
+      "cutout_radius_m": 110.4,
+      "span_m": [
+        147.4,
+        160.3
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 4.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        75.2,
+        81.7,
+        0.0
+      ]
+    },
+    {
+      "id": "cholon_heritage_cluster",
+      "name": "Quần thể Di sản Chợ Lớn – Chợ Bình Tây",
+      "ring": "RING_2",
+      "tile_id": "T_W02_S01",
+      "x": -4562.3,
+      "z": 2917.3,
+      "ground_y": 9.306,
+      "plinth_offset": -0.5,
+      "height_m": 118.0,
+      "glb_name": "cholon_heritage_cluster.glb",
+      "glb_rel": "ring2_outer/cholon_heritage_cluster.glb",
+      "size_bytes": 578004,
+      "triangles": 19446,
+      "is_world_baked": false,
+      "cutout_radius_m": 121.9,
+      "span_m": [
+        210.0,
+        118.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      },
+      "obb_cutout": [
+        106.5,
+        60.5,
+        0.0
+      ]
+    },
+    {
+      "id": "chua_ngoc_hoang",
+      "name": "Chùa Ngọc Hoàng (Phước Hải Tự — Điện Ngọc Hoàng, 73 Mai Thị Lựu, Phường ",
+      "ring": "RING_1",
+      "tile_id": "T_E00_N01",
+      "x": -150.81,
+      "z": -1296.5,
+      "ground_y": 9.831,
+      "plinth_offset": -0.5,
+      "height_m": 14.0,
+      "glb_name": "chua_ngoc_hoang.glb",
+      "glb_rel": "heritage_q1/chua_ngoc_hoang.glb",
+      "size_bytes": 306360,
+      "triangles": 54136,
+      "is_world_baked": false,
+      "cutout_radius_m": 19.6,
+      "span_m": [
+        24.8,
+        26.5
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        13.9,
+        14.8,
+        0.0
+      ]
+    },
+    {
+      "id": "chua_vinh_nghiem",
+      "name": "Chùa Vĩnh Nghiêm (339 Nam Kỳ Khởi Nghĩa, Phường Võ Thị Sáu, Quận 3)",
+      "ring": "RING_1",
+      "tile_id": "T_W01_N01",
+      "x": -1758.0,
+      "z": -1245.0,
+      "ground_y": 4.347,
+      "plinth_offset": -0.5,
+      "height_m": 40.0,
+      "glb_name": "chua_vinh_nghiem.glb",
+      "glb_rel": "heritage_q1/chua_vinh_nghiem.glb",
+      "size_bytes": 91828,
+      "triangles": 14504,
+      "is_world_baked": false,
+      "cutout_radius_m": 52.2,
+      "span_m": [
+        73.7,
+        69.6
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.65,
+        "water_overlap_pct": 0.0,
+        "shift_m": 30.1,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        38.4,
+        36.3,
+        0.0
+      ]
+    },
+    {
+      "id": "chua_xa_loi",
+      "name": "Chùa Xá Lợi (Chùa Phật học Xá Lợi — 89 Bà Huyện Thanh Quan, Phường Xuân ",
+      "ring": "RING_1",
+      "tile_id": "T_W01_S00",
+      "x": -1361.62,
+      "z": 437.45,
+      "ground_y": 10.422,
+      "plinth_offset": -0.5,
+      "height_m": 32.0,
+      "glb_name": "chua_xa_loi.glb",
+      "glb_rel": "heritage_q1/chua_xa_loi.glb",
+      "size_bytes": 1353808,
+      "triangles": 43016,
+      "is_world_baked": false,
+      "cutout_radius_m": 47.6,
+      "span_m": [
+        64.7,
+        65.6
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 12.7,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        33.9,
+        34.3,
+        0.0
+      ]
+    },
+    {
+      "id": "city_garden_binh_thanh",
+      "name": "LM City Garden (6 Tháp Elip Ngô Tất Tố)",
+      "ring": "RING_1",
+      "tile_id": "T_E01_N01",
+      "x": 1313.5,
+      "z": -1577.5,
+      "ground_y": 5.589,
+      "plinth_offset": -0.5,
+      "height_m": 108.0,
+      "glb_name": "city_garden_binh_thanh.glb",
+      "glb_rel": "vinhomes_binhthanh/city_garden_binh_thanh.glb",
+      "size_bytes": 532260,
+      "triangles": 27668,
+      "is_world_baked": false,
+      "cutout_radius_m": 120.7,
+      "span_m": [
+        175.1,
+        161.8
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 12.1,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        89.0,
+        82.4,
+        0.0
+      ]
+    },
+    {
+      "id": "cong_vien_tao_dan_dinh_thap",
+      "name": "Đền Tưởng niệm các Vua Hùng & Quần thể Kiến trúc Công viên Văn hóa Tao Đ",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": -718.6,
+      "z": 590.25,
+      "ground_y": 9.97,
+      "plinth_offset": -0.5,
+      "height_m": 15.0,
+      "glb_name": "cong_vien_tao_dan_dinh_thap.glb",
+      "glb_rel": "heritage_q1/cong_vien_tao_dan_dinh_thap.glb",
+      "size_bytes": 434960,
+      "triangles": 15456,
+      "is_world_baked": false,
+      "cutout_radius_m": 18.9,
+      "span_m": [
+        24.3,
+        24.9
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        13.7,
+        13.9,
+        0.0
+      ]
+    },
+    {
+      "id": "crescent_mall_secc_pmh",
+      "name": "Tổ hợp Thương mại Vòng cung Crescent Mall & Trung tâm Hội chợ Triển lãm SECC Phú Mỹ Hưng",
+      "ring": "RING_1",
+      "tile_id": "T_E01_S03",
+      "x": 2212.13,
+      "z": 5605.95,
+      "ground_y": 2.44,
+      "plinth_offset": -0.5,
+      "height_m": 30.0,
+      "glb_name": "crescent_mall_secc_pmh.glb",
+      "glb_rel": "south_and_aviation/crescent_mall_secc_pmh.glb",
+      "size_bytes": 2277968,
+      "triangles": 1470,
+      "is_world_baked": false,
+      "cutout_radius_m": 99.4,
+      "span_m": [
+        176.0,
+        86.0
+      ],
+      "rotation_y": 0.548,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 5.8,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        89.5,
+        44.5,
+        0.548
+      ]
+    },
+    {
+      "id": "cuchi_northwest_iz",
+      "name": "KCN Tây Bắc Củ Chi – Tân Phú Trung, Trung tâm Công nghệ cao & Nút giao l",
+      "ring": "RING_3",
+      "tile_id": "T_W11_N09",
+      "x": -22070.0,
+      "z": -17714.8,
+      "ground_y": 4.0,
+      "plinth_offset": -0.5,
+      "height_m": 85.0,
+      "glb_name": "cuchi_northwest_iz.glb",
+      "glb_rel": "ring2_outer/cuchi_northwest_iz.glb",
+      "size_bytes": 884256,
+      "triangles": 27076,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        640.0,
+        640.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      }
+    },
+    {
+      "id": "cuchi_tunnels_benduoc",
+      "name": "Khu Di tích Lịch sử Địa đạo Củ Chi, Đền Tưởng niệm Liệt sĩ Bến Dược & Cầ",
+      "ring": "RING_3",
+      "tile_id": "T_W13_N20",
+      "x": -26026.8,
+      "z": -40071.2,
+      "ground_y": 4.0,
+      "plinth_offset": -0.35,
+      "height_m": 39.0,
+      "glb_name": "cuchi_tunnels_benduoc.glb",
+      "glb_rel": "ring2_outer/cuchi_tunnels_benduoc.glb",
+      "size_bytes": 915404,
+      "triangles": 53852,
+      "is_world_baked": false,
+      "cutout_radius_m": 197.5,
+      "span_m": [
+        316.0,
+        232.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      },
+      "obb_cutout": [
+        159.5,
+        117.5,
+        0.0
+      ]
+    },
+    {
+      "id": "d_edge_thao_dien",
+      "name": "LM d'Edge Thảo Điền (2 Tháp Aire & Breze 22 tầng nối Cầu kính Hồ bơi Vô ",
+      "ring": "WAVE_2",
+      "tile_id": "T_E02_N01",
+      "x": 3697.1,
+      "z": -2675.1,
+      "ground_y": 4.776,
+      "plinth_offset": -0.5,
+      "height_m": 88.0,
+      "glb_name": "d_edge_thao_dien.glb",
+      "glb_rel": "vinhomes_binhthanh/d_edge_thao_dien.glb",
+      "size_bytes": 2231612,
+      "triangles": 11344,
+      "is_world_baked": false,
+      "cutout_radius_m": 42.3,
+      "span_m": [
+        66.0,
+        48.0
+      ],
+      "rotation_y": 0.1833,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 16.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        34.5,
+        25.5,
+        0.1833
+      ]
+    },
+    {
+      "id": "damsen_aeon_west",
+      "name": "Đầm Sen – SVĐ Thống Nhất – Phú Thọ – AEON",
+      "ring": "RING_2",
+      "tile_id": "T_W03_S00",
+      "x": -5894.6,
+      "z": 560.2,
+      "ground_y": 9.924,
+      "plinth_offset": -0.5,
+      "height_m": 60.0,
+      "glb_name": "damsen_aeon_west.glb",
+      "glb_rel": "ring2_outer/damsen_aeon_west.glb",
+      "size_bytes": 2267304,
+      "triangles": 6730,
+      "is_world_baked": false,
+      "cutout_radius_m": 153.0,
+      "span_m": [
+        236.0,
+        190.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      },
+      "obb_cutout": [
+        119.5,
+        96.5,
+        0.0
+      ]
+    },
+    {
+      "id": "deutsches_haus_hcmc",
+      "name": "Ngôi nhà Đức TP.HCM (Deutsches Haus Ho Chi Minh City — 33 Lê Duẩn, Phườn",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 179.33,
+      "z": -220.09,
+      "ground_y": 11.929,
+      "plinth_offset": -0.5,
+      "height_m": 107.0,
+      "glb_name": "deutsches_haus_hcmc.glb",
+      "glb_rel": "cbd_skyscrapers/deutsches_haus_hcmc.glb",
+      "size_bytes": 304164,
+      "triangles": 11520,
+      "is_world_baked": false,
+      "cutout_radius_m": 49.7,
+      "span_m": [
+        69.1,
+        67.1
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 1.0,
+        "moved_from_prev_m": 48.9
+      },
+      "obb_cutout": [
+        36.0,
+        35.0,
+        0.0
+      ]
+    },
+    {
+      "id": "dh_khoa_hoc_tu_nhien_q5",
+      "name": "Trường Đại học Khoa học Tự nhiên — ĐHQG-HCM (Cơ sở 1: 227 Nguyễn Văn Cừ,",
+      "ring": "RING_1",
+      "tile_id": "T_W01_S01",
+      "x": -1828.9,
+      "z": 1885.8,
+      "ground_y": 7.539,
+      "plinth_offset": -0.5,
+      "height_m": 42.0,
+      "glb_name": "dh_khoa_hoc_tu_nhien_q5.glb",
+      "glb_rel": "heritage_q1/dh_khoa_hoc_tu_nhien_q5.glb",
+      "size_bytes": 2198364,
+      "triangles": 11760,
+      "is_world_baked": false,
+      "cutout_radius_m": 81.8,
+      "span_m": [
+        109.5,
+        117.4
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 5.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        56.2,
+        60.2,
+        0.0
+      ]
+    },
+    {
+      "id": "dh_kien_truc_tphcm",
+      "name": "Trường Đại học Kiến trúc Thành phố Hồ Chí Minh — UAH (196 Pasteur, Phườn",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": -455.0,
+      "z": -302.0,
+      "ground_y": 11.987,
+      "plinth_offset": -0.5,
+      "height_m": 28.0,
+      "glb_name": "dh_kien_truc_tphcm.glb",
+      "glb_rel": "heritage_q1/dh_kien_truc_tphcm.glb",
+      "size_bytes": 879540,
+      "triangles": 8568,
+      "is_world_baked": false,
+      "cutout_radius_m": 66.7,
+      "span_m": [
+        92.6,
+        91.8
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        47.8,
+        47.4,
+        0.0
+      ]
+    },
+    {
+      "id": "dh_rmit_nam_sai_gon",
+      "name": "LM Đại học RMIT Nam Sài Gòn (702 Nguyễn Văn Linh)",
+      "ring": "WAVE_2",
+      "tile_id": "T_E00_S03",
+      "x": -393.31,
+      "z": 5587.04,
+      "ground_y": 4.157,
+      "plinth_offset": -0.5,
+      "height_m": 22.0,
+      "glb_name": "dh_rmit_nam_sai_gon.glb",
+      "glb_rel": "south_and_aviation/dh_rmit_nam_sai_gon.glb",
+      "size_bytes": 2230796,
+      "triangles": 2926,
+      "is_world_baked": false,
+      "cutout_radius_m": 61.0,
+      "span_m": [
+        108.0,
+        50.0
+      ],
+      "rotation_y": -0.0349,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        55.5,
+        26.5,
+        -0.0349
+      ]
+    },
+    {
+      "id": "dh_su_pham_tphcm",
+      "name": "Trường Đại học Sư phạm TP. Hồ Chí Minh (HCMUE — 280 An Dương Vương, Phườ",
+      "ring": "RING_1",
+      "tile_id": "T_W01_S01",
+      "x": -1827.94,
+      "z": 2042.51,
+      "ground_y": 7.862,
+      "plinth_offset": -0.5,
+      "height_m": 36.0,
+      "glb_name": "dh_su_pham_tphcm.glb",
+      "glb_rel": "heritage_q1/dh_su_pham_tphcm.glb",
+      "size_bytes": 891284,
+      "triangles": 6880,
+      "is_world_baked": false,
+      "cutout_radius_m": 87.7,
+      "span_m": [
+        127.4,
+        116.2
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        65.2,
+        59.6,
+        0.0
+      ]
+    },
+    {
+      "id": "diamond_plaza",
+      "name": "Diamond Plaza Saigon (34 Lê Duẩn)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": -62.61,
+      "z": -150.32,
+      "ground_y": 12.0,
+      "plinth_offset": -0.5,
+      "height_m": 82.0,
+      "glb_name": "diamond_plaza.glb",
+      "glb_rel": "cbd_skyscrapers/diamond_plaza.glb",
+      "size_bytes": 61932,
+      "triangles": 11820,
+      "is_world_baked": false,
+      "cutout_radius_m": 56.2,
+      "span_m": [
+        76.4,
+        78.4
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        39.7,
+        40.7,
+        0.0
+      ]
+    },
+    {
+      "id": "dinh_doc_lap",
+      "name": "Dinh Độc Lập",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": -395.1,
+      "z": 312.1,
+      "ground_y": 11.925,
+      "plinth_offset": -0.5,
+      "height_m": 26.0,
+      "glb_name": "dinh_doc_lap.glb",
+      "glb_rel": "heritage_q1/dinh_doc_lap.glb",
+      "size_bytes": 2905532,
+      "triangles": 8030,
+      "is_world_baked": false,
+      "cutout_radius_m": 60.2,
+      "span_m": [
+        81.6,
+        84.3
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        42.3,
+        43.6,
+        0.0
+      ]
+    },
+    {
+      "id": "empire_city_mua_88",
+      "name": "LM Empire City & Tháp Quan sát 88 Tầng (Tương lai)",
+      "ring": "RING_1",
+      "tile_id": "T_E01_S01",
+      "x": 1499.02,
+      "z": 1169.3,
+      "ground_y": 3.093,
+      "plinth_offset": -0.5,
+      "height_m": 333.0,
+      "glb_name": "empire_city_mua_88.glb",
+      "glb_rel": "metro_thuthiem/empire_city_mua_88.glb",
+      "size_bytes": 700860,
+      "triangles": 12040,
+      "is_world_baked": false,
+      "cutout_radius_m": 67.5,
+      "span_m": [
+        55.0,
+        120.0
+      ],
+      "rotation_y": 0.3142,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 8.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        29.0,
+        61.5,
+        0.3142
+      ]
+    },
+    {
+      "id": "friendship_tower_le_duan",
+      "name": "Friendship Tower (31 Lê Duẩn)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 216.86,
+      "z": -287.18,
+      "ground_y": 12.0,
+      "plinth_offset": -0.5,
+      "height_m": 92.0,
+      "glb_name": "friendship_tower_le_duan.glb",
+      "glb_rel": "cbd_skyscrapers/friendship_tower_le_duan.glb",
+      "size_bytes": 1603624,
+      "triangles": 10008,
+      "is_world_baked": false,
+      "cutout_radius_m": 30.7,
+      "span_m": [
+        41.5,
+        41.1
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 10.4
+      },
+      "obb_cutout": [
+        22.2,
+        22.1,
+        0.0
+      ]
+    },
+    {
+      "id": "ga_ben_thanh_skylight",
+      "name": "Giếng trời Hoa Sen Ga Metro Bến Thành",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": -112.0,
+      "z": 940.0,
+      "ground_y": 5.592,
+      "plinth_offset": -0.5,
+      "height_m": 6.0,
+      "glb_name": "ga_ben_thanh_skylight.glb",
+      "glb_rel": "metro_thuthiem/ga_ben_thanh_skylight.glb",
+      "size_bytes": 1244812,
+      "triangles": 2944,
+      "is_world_baked": false,
+      "cutout_radius_m": 16.8,
+      "span_m": [
+        21.6,
+        21.6
+      ],
+      "rotation_y": 2.1293,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 10.9,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        12.3,
+        12.3,
+        2.1293
+      ]
+    },
+    {
+      "id": "ga_metro_ba_son_va_nha_hat",
+      "name": "LM Ga Ngầm Metro Nhà hát Thành phố & Ba Son",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 685.38,
+      "z": 164.66,
+      "ground_y": 7.992,
+      "plinth_offset": -0.5,
+      "height_m": 12.0,
+      "glb_name": "ga_metro_ba_son_va_nha_hat.glb",
+      "glb_rel": "metro_thuthiem/ga_metro_ba_son_va_nha_hat.glb",
+      "size_bytes": 435552,
+      "triangles": 13244,
+      "is_world_baked": false,
+      "cutout_radius_m": 32.4,
+      "span_m": [
+        56.0,
+        26.0
+      ],
+      "rotation_y": 0.8447,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 9.5,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        29.5,
+        14.5,
+        0.8447
+      ]
+    },
+    {
+      "id": "ga_sai_gon",
+      "name": "Nhà ga Hành khách Sài Gòn (Ga Hòa Hưng — Số 1 Nguyễn Thông, Phường Nhiêu",
+      "ring": "RING_1",
+      "tile_id": "T_W01_S00",
+      "x": -2389.13,
+      "z": -277.06,
+      "ground_y": 6.415,
+      "plinth_offset": -0.5,
+      "height_m": 20.0,
+      "glb_name": "ga_sai_gon.glb",
+      "glb_rel": "heritage_q1/ga_sai_gon.glb",
+      "size_bytes": 499708,
+      "triangles": 20472,
+      "is_world_baked": false,
+      "cutout_radius_m": 50.6,
+      "span_m": [
+        77.6,
+        60.3
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        40.3,
+        31.6,
+        0.0
+      ]
+    },
+    {
+      "id": "gateway_thao_dien",
+      "name": "LM Gateway Thảo Điền & Estella Heights",
+      "ring": "RING_1",
+      "tile_id": "T_E03_N01",
+      "x": 5141.13,
+      "z": -2645.62,
+      "ground_y": 3.47,
+      "plinth_offset": -0.5,
+      "height_m": 140.0,
+      "glb_name": "gateway_thao_dien.glb",
+      "glb_rel": "vinhomes_binhthanh/gateway_thao_dien.glb",
+      "size_bytes": 1713796,
+      "triangles": 4800,
+      "is_world_baked": false,
+      "cutout_radius_m": 54.5,
+      "span_m": [
+        74.0,
+        76.0
+      ],
+      "rotation_y": 0.2269,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 14.3,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        38.5,
+        39.5,
+        0.2269
+      ]
+    },
+    {
+      "id": "grand_hotel_saigon",
+      "name": "LM Khách sạn Grand Saigon",
+      "ring": "WAVE_2",
+      "tile_id": "T_E00_S00",
+      "x": 783.67,
+      "z": 682.03,
+      "ground_y": 2.685,
+      "plinth_offset": -0.5,
+      "height_m": 48.0,
+      "glb_name": "grand_hotel_saigon.glb",
+      "glb_rel": "heritage_q1/grand_hotel_saigon.glb",
+      "size_bytes": 87772,
+      "triangles": 19126,
+      "is_world_baked": false,
+      "cutout_radius_m": 39.8,
+      "span_m": [
+        54.0,
+        54.2
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.22,
+        "water_overlap_pct": 0.0,
+        "shift_m": 10.9,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        28.5,
+        28.6,
+        0.0
+      ]
+    },
+    {
+      "id": "hai_quan_tphcm_1887",
+      "name": "LM Trụ sở Cục Hải quan TP.HCM",
+      "ring": "WAVE_2",
+      "tile_id": "T_E00_S00",
+      "x": 742.17,
+      "z": 912.83,
+      "ground_y": 2.785,
+      "plinth_offset": -0.5,
+      "height_m": 20.0,
+      "glb_name": "hai_quan_tphcm_1887.glb",
+      "glb_rel": "heritage_q1/hai_quan_tphcm_1887.glb",
+      "size_bytes": 2195956,
+      "triangles": 4302,
+      "is_world_baked": false,
+      "cutout_radius_m": 34.8,
+      "span_m": [
+        50.5,
+        43.5
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 4.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        26.8,
+        23.2,
+        0.0
+      ]
+    },
+    {
+      "id": "ham_thu_thiem_portal_q1_tt",
+      "name": "LM Cửa Hầm Thủ Thiêm / Đường hầm sông Sài Gòn (Đầu Quận 1 & Đầu Thủ Thiê",
+      "ring": "WAVE_2",
+      "tile_id": "T_E01_S00",
+      "x": 1492.0,
+      "z": 944.0,
+      "ground_y": 3.049,
+      "plinth_offset": -0.5,
+      "height_m": 18.0,
+      "glb_name": "ham_thu_thiem_portal_q1_tt.glb",
+      "glb_rel": "metro_thuthiem/ham_thu_thiem_portal_q1_tt.glb",
+      "size_bytes": 2217636,
+      "triangles": 7252,
+      "is_world_baked": false,
+      "cutout_radius_m": 65.6,
+      "span_m": [
+        120.0,
+        45.0
+      ],
+      "rotation_y": 0.1815,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      },
+      "obb_cutout": [
+        61.5,
+        24.0,
+        0.1815
+      ]
+    },
+    {
+      "id": "hiep_phuoc_port_iz",
+      "name": "Cảng Quốc tế Hiệp Phước, Cảng SPCT & KCN Hiệp Phước Nhà Bè (Sông Soài Rạ",
+      "ring": "RING_3",
+      "tile_id": "T_E03_S08",
+      "x": 6437.3,
+      "z": 16424.0,
+      "ground_y": 4.0,
+      "plinth_offset": -0.5,
+      "height_m": 86.0,
+      "glb_name": "hiep_phuoc_port_iz.glb",
+      "glb_rel": "ring2_outer/hiep_phuoc_port_iz.glb",
+      "size_bytes": 902580,
+      "triangles": 24844,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        2210.0,
+        2900.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      }
+    },
+    {
+      "id": "hilton_saigon_melinh",
+      "name": "Hilton Saigon (11 Công trường Mê Linh, Phường Bến Nghé, Quận 1, TP.HCM)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 736.12,
+      "z": 520.68,
+      "ground_y": 4.692,
+      "plinth_offset": -0.5,
+      "height_m": 140.0,
+      "glb_name": "hilton_saigon_melinh.glb",
+      "glb_rel": "cbd_skyscrapers/hilton_saigon_melinh.glb",
+      "size_bytes": 1683968,
+      "triangles": 9640,
+      "is_world_baked": false,
+      "cutout_radius_m": 26.9,
+      "span_m": [
+        26.6,
+        43.2
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.01,
+        "water_overlap_pct": 0.0,
+        "shift_m": 10.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        14.8,
+        23.1,
+        0.0
+      ]
+    },
+    {
+      "id": "ho_con_rua_q3",
+      "name": "Hồ Con Rùa (Công trường Quốc tế — Nút giao Phạm Ngọc Thạch – Võ Văn Tần ",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": -362.7,
+      "z": -318.8,
+      "ground_y": 7.663,
+      "plinth_offset": -0.5,
+      "height_m": 16.0,
+      "glb_name": "ho_con_rua_q3.glb",
+      "glb_rel": "heritage_q1/ho_con_rua_q3.glb",
+      "size_bytes": 83976,
+      "triangles": 15334,
+      "is_world_baked": false,
+      "cutout_radius_m": 49.6,
+      "span_m": [
+        68.0,
+        68.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": false,
+        "road_overlap_pct": 27.51,
+        "water_overlap_pct": 36.29,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        35.5,
+        35.5,
+        0.0
+      ]
+    },
+    {
+      "id": "hocmon_binhdien_hub",
+      "name": "Nút giao An Sương QL22 Hóc Môn, Chợ Đầu mối Bình Điền & KĐT Bình Chánh",
+      "ring": "RING_3",
+      "tile_id": "T_W05_S04",
+      "x": -10237.8,
+      "z": 8218.4,
+      "ground_y": 1.35,
+      "plinth_offset": -0.5,
+      "height_m": 78.0,
+      "glb_name": "hocmon_binhdien_hub.glb",
+      "glb_rel": "ring2_outer/hocmon_binhdien_hub.glb",
+      "size_bytes": 494840,
+      "triangles": 12524,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        440.0,
+        360.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      }
+    },
+    {
+      "id": "hotel_continental_saigon",
+      "name": "LM Khách sạn Continental Saigon (1880)",
+      "ring": "WAVE_2",
+      "tile_id": "T_E00_S00",
+      "x": 385.0,
+      "z": 318.0,
+      "ground_y": 8.297,
+      "plinth_offset": -0.5,
+      "height_m": 21.0,
+      "glb_name": "hotel_continental_saigon.glb",
+      "glb_rel": "heritage_q1/hotel_continental_saigon.glb",
+      "size_bytes": 56372,
+      "triangles": 10004,
+      "is_world_baked": false,
+      "cutout_radius_m": 45.4,
+      "span_m": [
+        60.4,
+        63.6
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 10.4,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        31.7,
+        33.3,
+        0.0
+      ]
+    },
+    {
+      "id": "hotel_majestic_saigon",
+      "name": "LM Khách sạn Majestic Saigon (1925)",
+      "ring": "WAVE_2",
+      "tile_id": "T_E00_S00",
+      "x": 774.0,
+      "z": 755.85,
+      "ground_y": 2.816,
+      "plinth_offset": -0.5,
+      "height_m": 30.0,
+      "glb_name": "hotel_majestic_saigon.glb",
+      "glb_rel": "heritage_q1/hotel_majestic_saigon.glb",
+      "size_bytes": 1287940,
+      "triangles": 8374,
+      "is_world_baked": false,
+      "cutout_radius_m": 52.3,
+      "span_m": [
+        67.1,
+        76.2
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        35.0,
+        39.6,
+        0.0
+      ]
+    },
+    {
+      "id": "kcx_tan_thuan_hub",
+      "name": "LM Tòa nhà Điều hành KCX Tân Thuận & Cảng Bến Nghé",
+      "ring": "WAVE_2",
+      "tile_id": "T_E02_S02",
+      "x": 4311.68,
+      "z": 3003.97,
+      "ground_y": 4.554,
+      "plinth_offset": -0.5,
+      "height_m": 34.0,
+      "glb_name": "kcx_tan_thuan_hub.glb",
+      "glb_rel": "south_and_aviation/kcx_tan_thuan_hub.glb",
+      "size_bytes": 2221672,
+      "triangles": 3460,
+      "is_world_baked": false,
+      "cutout_radius_m": 63.3,
+      "span_m": [
+        114.0,
+        48.0
+      ],
+      "rotation_y": 0.0454,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      },
+      "obb_cutout": [
+        58.5,
+        25.5,
+        0.0454
+      ]
+    },
+    {
+      "id": "landmark_81",
+      "name": "Landmark 81 Vinhomes Central Park",
+      "ring": "RING_1",
+      "tile_id": "T_E01_N01",
+      "x": 2479.24,
+      "z": -1677.59,
+      "ground_y": 3.383,
+      "plinth_offset": -0.5,
+      "height_m": 461.2,
+      "glb_name": "landmark_81.glb",
+      "glb_rel": "vinhomes_binhthanh/landmark_81.glb",
+      "size_bytes": 2523520,
+      "triangles": 4740,
+      "is_world_baked": false,
+      "cutout_radius_m": 72.3,
+      "span_m": [
+        98.2,
+        101.9
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        50.6,
+        52.5,
+        0.0
+      ]
+    },
+    {
+      "id": "le_meridien_saigon",
+      "name": "Le Méridien Saigon (3C Tôn Đức Thắng)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 786.51,
+      "z": -15.49,
+      "ground_y": 6.858,
+      "plinth_offset": -0.5,
+      "height_m": 98.0,
+      "glb_name": "le_meridien_saigon.glb",
+      "glb_rel": "cbd_skyscrapers/le_meridien_saigon.glb",
+      "size_bytes": 1618920,
+      "triangles": 8068,
+      "is_world_baked": false,
+      "cutout_radius_m": 47.8,
+      "span_m": [
+        59.9,
+        70.6
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 1.7,
+        "water_overlap_pct": 0.0,
+        "shift_m": 12.7,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        31.4,
+        36.8,
+        0.0
+      ]
+    },
+    {
+      "id": "lim_tower_1_ton_duc_thang",
+      "name": "LIM Tower 1 (9-11 Tôn Đức Thắng)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 788.32,
+      "z": -226.36,
+      "ground_y": 7.761,
+      "plinth_offset": -0.5,
+      "height_m": 140.0,
+      "glb_name": "lim_tower_1_ton_duc_thang.glb",
+      "glb_rel": "cbd_skyscrapers/lim_tower_1_ton_duc_thang.glb",
+      "size_bytes": 1607456,
+      "triangles": 5744,
+      "is_world_baked": false,
+      "cutout_radius_m": 30.5,
+      "span_m": [
+        42.1,
+        40.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 4.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        22.6,
+        21.5,
+        0.0
+      ]
+    },
+    {
+      "id": "lotter_mart_q7_nam_sai_gon",
+      "name": "LM Lotte Mart Quận 7 & Kenton Node",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S02",
+      "x": 364.64,
+      "z": 4306.34,
+      "ground_y": 4.245,
+      "plinth_offset": -0.5,
+      "height_m": 18.0,
+      "glb_name": "lotter_mart_q7_nam_sai_gon.glb",
+      "glb_rel": "south_and_aviation/lotter_mart_q7_nam_sai_gon.glb",
+      "size_bytes": 2267760,
+      "triangles": 3200,
+      "is_world_baked": false,
+      "cutout_radius_m": 70.9,
+      "span_m": [
+        92.0,
+        104.0
+      ],
+      "rotation_y": 1.4015,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 14.3,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        47.5,
+        53.5,
+        1.4015
+      ]
+    },
+    {
+      "id": "m_plaza_saigon",
+      "name": "mPlaza Saigon (Kumho Asiana Plaza — 39 Lê Duẩn, Phường Bến Nghé, Quận 1,",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 142.8,
+      "z": -195.5,
+      "ground_y": 11.902,
+      "plinth_offset": -0.5,
+      "height_m": 128.0,
+      "glb_name": "m_plaza_saigon.glb",
+      "glb_rel": "cbd_skyscrapers/m_plaza_saigon.glb",
+      "size_bytes": 1751080,
+      "triangles": 6196,
+      "is_world_baked": false,
+      "cutout_radius_m": 103.3,
+      "span_m": [
+        144.7,
+        143.2
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 10.4,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        73.8,
+        73.1,
+        0.0
+      ]
+    },
+    {
+      "id": "marriott_ba_son_grand_marina",
+      "name": "Grand Marina Saigon — Lake & Sea Towers (Marriott & JW Marriott Branded ",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 951.06,
+      "z": -648.94,
+      "ground_y": 6.113,
+      "plinth_offset": -0.5,
+      "height_m": 165.0,
+      "glb_name": "marriott_ba_son_grand_marina.glb",
+      "glb_rel": "cbd_skyscrapers/marriott_ba_son_grand_marina.glb",
+      "size_bytes": 259824,
+      "triangles": 11852,
+      "is_world_baked": false,
+      "cutout_radius_m": 105.0,
+      "span_m": [
+        147.4,
+        145.2
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.03,
+        "water_overlap_pct": 0.0,
+        "shift_m": 48.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        75.2,
+        74.1,
+        0.0
+      ]
+    },
+    {
+      "id": "masteri_an_phu",
+      "name": "Masteri An Phú & Lumière Riverside (179 & 259 Xa lộ Hà Nội / Võ Nguyên G",
+      "ring": "RING_1",
+      "tile_id": "T_E03_N01",
+      "x": 5254.37,
+      "z": -2671.54,
+      "ground_y": 3.687,
+      "plinth_offset": -0.5,
+      "height_m": 142.0,
+      "glb_name": "masteri_an_phu.glb",
+      "glb_rel": "vinhomes_binhthanh/masteri_an_phu.glb",
+      "size_bytes": 144560,
+      "triangles": 23980,
+      "is_world_baked": false,
+      "cutout_radius_m": 63.2,
+      "span_m": [
+        110.0,
+        56.0
+      ],
+      "rotation_y": 0.1745,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.03,
+        "water_overlap_pct": 0.0,
+        "shift_m": 19.4,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        56.5,
+        29.5,
+        0.1745
+      ]
+    },
+    {
+      "id": "mb_sunny_tower_q1",
+      "name": "MB Sunny Tower (259 Trần Hưng Đạo, Phường Cô Giang, Quận 1, TP.HCM)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S01",
+      "x": -928.03,
+      "z": 2014.97,
+      "ground_y": 7.847,
+      "plinth_offset": -0.5,
+      "height_m": 92.0,
+      "glb_name": "mb_sunny_tower_q1.glb",
+      "glb_rel": "cbd_skyscrapers/mb_sunny_tower_q1.glb",
+      "size_bytes": 91792,
+      "triangles": 15048,
+      "is_world_baked": false,
+      "cutout_radius_m": 40.0,
+      "span_m": [
+        49.5,
+        59.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 24.4,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        26.2,
+        31.0,
+        0.0
+      ]
+    },
+    {
+      "id": "me_linh_point_tower",
+      "name": "Mê Linh Point Tower",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 752.78,
+      "z": 581.43,
+      "ground_y": 4.039,
+      "plinth_offset": -0.5,
+      "height_m": 95.0,
+      "glb_name": "me_linh_point_tower.glb",
+      "glb_rel": "cbd_skyscrapers/me_linh_point_tower.glb",
+      "size_bytes": 1606876,
+      "triangles": 9688,
+      "is_world_baked": false,
+      "cutout_radius_m": 39.1,
+      "span_m": [
+        52.7,
+        53.6
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.69,
+        "water_overlap_pct": 0.0,
+        "shift_m": 8.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        27.9,
+        28.3,
+        0.0
+      ]
+    },
+    {
+      "id": "metro_line1_elevated_stations_viaduct",
+      "name": "Cụm Ga Trên Cao Văn Thánh – Tân Cảng – Thảo Điền & Dầm Cầu Cạn Chữ U Metro Số 1",
+      "ring": "RING_1",
+      "tile_id": "T_E01_N01",
+      "x": 2452.63,
+      "z": -1891.69,
+      "ground_y": 3.626,
+      "plinth_offset": -0.5,
+      "height_m": 32.0,
+      "glb_name": "metro_line1_elevated_stations_viaduct.glb",
+      "glb_rel": "metro_thuthiem/metro_line1_elevated_stations_viaduct.glb",
+      "size_bytes": 2214168,
+      "triangles": 2480,
+      "is_world_baked": false,
+      "cutout_radius_m": 59.4,
+      "span_m": [
+        110.0,
+        36.0
+      ],
+      "rotation_y": 2.063,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 1.91,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        56.5,
+        19.5,
+        2.063
+      ]
+    },
+    {
+      "id": "new_world_saigon_hotel",
+      "name": "LM Khách sạn New World Saigon",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": -455.68,
+      "z": 986.63,
+      "ground_y": 7.798,
+      "plinth_offset": -0.5,
+      "height_m": 56.0,
+      "glb_name": "new_world_saigon_hotel.glb",
+      "glb_rel": "cbd_skyscrapers/new_world_saigon_hotel.glb",
+      "size_bytes": 282468,
+      "triangles": 13724,
+      "is_world_baked": false,
+      "cutout_radius_m": 78.3,
+      "span_m": [
+        134.8,
+        73.7
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.16,
+        "water_overlap_pct": 0.0,
+        "shift_m": 12.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        68.9,
+        38.4,
+        0.0
+      ]
+    },
+    {
+      "id": "nexus_tower_ton_duc_thang",
+      "name": "The Nexus Tower (Ba Son Nam — 3A–3B Tôn Đức Thắng & 13 Nguyễn Siêu, Phườ",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 831.59,
+      "z": 20.25,
+      "ground_y": 5.569,
+      "plinth_offset": -0.5,
+      "height_m": 145.0,
+      "glb_name": "nexus_tower_ton_duc_thang.glb",
+      "glb_rel": "cbd_skyscrapers/nexus_tower_ton_duc_thang.glb",
+      "size_bytes": 307788,
+      "triangles": 11368,
+      "is_world_baked": false,
+      "cutout_radius_m": 38.8,
+      "span_m": [
+        53.3,
+        52.3
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.01,
+        "water_overlap_pct": 0.0,
+        "shift_m": 1.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        28.1,
+        27.6,
+        0.0
+      ]
+    },
+    {
+      "id": "ngan_hang_nha_nuoc_tphcm",
+      "name": "LM Ngân hàng Nhà nước Chi nhánh TP.HCM",
+      "ring": "WAVE_2",
+      "tile_id": "T_E00_S01",
+      "x": 510.7,
+      "z": 1151.3,
+      "ground_y": 2.349,
+      "plinth_offset": -0.5,
+      "height_m": 24.0,
+      "glb_name": "ngan_hang_nha_nuoc_tphcm.glb",
+      "glb_rel": "heritage_q1/ngan_hang_nha_nuoc_tphcm.glb",
+      "size_bytes": 714808,
+      "triangles": 5444,
+      "is_world_baked": false,
+      "cutout_radius_m": 51.1,
+      "span_m": [
+        66.1,
+        74.1
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        34.5,
+        38.5,
+        0.0
+      ]
+    },
+    {
+      "id": "nha_hat_giao_huong_thuthiem",
+      "name": "LM Nhà hát Giao hưởng Nhạc Vũ Kịch Thủ Thiêm",
+      "ring": "RING_1",
+      "tile_id": "T_E01_S00",
+      "x": 1501.67,
+      "z": -24.58,
+      "ground_y": 3.172,
+      "plinth_offset": -0.5,
+      "height_m": 42.0,
+      "glb_name": "nha_hat_giao_huong_thuthiem.glb",
+      "glb_rel": "metro_thuthiem/nha_hat_giao_huong_thuthiem.glb",
+      "size_bytes": 1611808,
+      "triangles": 2644,
+      "is_world_baked": false,
+      "cutout_radius_m": 70.5,
+      "span_m": [
+        108.0,
+        86.0
+      ],
+      "rotation_y": 0.9076,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        55.5,
+        44.5,
+        0.9076
+      ]
+    },
+    {
+      "id": "nha_hat_hoa_binh",
+      "name": "LM Nhà hát Hòa Bình Quận 10",
+      "ring": "WAVE_2",
+      "tile_id": "T_W01_S00",
+      "x": -2748.5,
+      "z": 842.1,
+      "ground_y": 8.741,
+      "plinth_offset": -0.5,
+      "height_m": 28.0,
+      "glb_name": "nha_hat_hoa_binh.glb",
+      "glb_rel": "heritage_q1/nha_hat_hoa_binh.glb",
+      "size_bytes": 2231280,
+      "triangles": 2238,
+      "is_world_baked": false,
+      "cutout_radius_m": 60.2,
+      "span_m": [
+        82.4,
+        83.6
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        42.7,
+        43.3,
+        0.0
+      ]
+    },
+    {
+      "id": "nha_hat_thanh_pho",
+      "name": "Nhà hát Thành phố",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 459.4,
+      "z": 339.1,
+      "ground_y": 8.46,
+      "plinth_offset": -0.5,
+      "height_m": 28.0,
+      "glb_name": "nha_hat_thanh_pho.glb",
+      "glb_rel": "heritage_q1/nha_hat_thanh_pho.glb",
+      "size_bytes": 3499060,
+      "triangles": 2914,
+      "is_world_baked": false,
+      "cutout_radius_m": 40.8,
+      "span_m": [
+        54.4,
+        56.6
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 3.2,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        28.7,
+        29.8,
+        0.0
+      ]
+    },
+    {
+      "id": "nha_tho_duc_ba",
+      "name": "Nhà thờ Đức Bà Sài Gòn",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 3.3,
+      "z": 5.07,
+      "ground_y": 12.0,
+      "plinth_offset": -0.5,
+      "height_m": 57.6,
+      "glb_name": "nha_tho_duc_ba.glb",
+      "glb_rel": "heritage_q1/nha_tho_duc_ba.glb",
+      "size_bytes": 3626024,
+      "triangles": 4838,
+      "is_world_baked": false,
+      "cutout_radius_m": 50.6,
+      "span_m": [
+        70.7,
+        68.2
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        36.9,
+        35.6,
+        0.0
+      ]
+    },
+    {
+      "id": "nha_tho_huyen_sy",
+      "name": "Nhà thờ Huyện Sĩ (Nhà thờ Chợ Đũi — 01 Tôn Thất Tùng, Phường Phạm Ngũ Lã",
+      "ring": "RING_1",
+      "tile_id": "T_W01_S01",
+      "x": -1096.89,
+      "z": 1180.39,
+      "ground_y": 8.704,
+      "plinth_offset": -0.5,
+      "height_m": 45.0,
+      "glb_name": "nha_tho_huyen_sy.glb",
+      "glb_rel": "heritage_q1/nha_tho_huyen_sy.glb",
+      "size_bytes": 722224,
+      "triangles": 16708,
+      "is_world_baked": false,
+      "cutout_radius_m": 45.4,
+      "span_m": [
+        61.4,
+        62.9
+      ],
+      "rotation_y": 1.5329,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 12.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        32.2,
+        33.0,
+        1.5329
+      ]
+    },
+    {
+      "id": "nha_tho_tan_dinh",
+      "name": "Nhà thờ Tân Định (Nhà thờ Màu Hồng — 289 Hai Bà Trưng, Phường Võ Thị Sáu",
+      "ring": "RING_1",
+      "tile_id": "T_E00_N01",
+      "x": -917.9,
+      "z": -963.1,
+      "ground_y": 9.873,
+      "plinth_offset": -0.5,
+      "height_m": 52.0,
+      "glb_name": "nha_tho_tan_dinh.glb",
+      "glb_rel": "heritage_q1/nha_tho_tan_dinh.glb",
+      "size_bytes": 2297284,
+      "triangles": 3258,
+      "is_world_baked": false,
+      "cutout_radius_m": 47.6,
+      "span_m": [
+        59.2,
+        70.6
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 14.6,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        31.1,
+        36.8,
+        0.0
+      ]
+    },
+    {
+      "id": "nowzone_royal_tower_q5",
+      "name": "LM Nowzone & Royal Tower Nguyễn Văn Cừ (Khu phức hợp Royal Centre: TTTM ",
+      "ring": "WAVE_2",
+      "tile_id": "T_W01_S01",
+      "x": -1742.5,
+      "z": 1725.6,
+      "ground_y": 7.248,
+      "plinth_offset": -0.5,
+      "height_m": 88.0,
+      "glb_name": "nowzone_royal_tower_q5.glb",
+      "glb_rel": "cbd_skyscrapers/nowzone_royal_tower_q5.glb",
+      "size_bytes": 1677736,
+      "triangles": 21144,
+      "is_world_baked": false,
+      "cutout_radius_m": 59.4,
+      "span_m": [
+        69.6,
+        92.6
+      ],
+      "rotation_y": 0.3166,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        36.3,
+        47.8,
+        0.3166
+      ]
+    },
+    {
+      "id": "pearl_plaza_dien_bien_phu",
+      "name": "Tổ hợp Pearl Plaza — 561A Điện Biên Phủ, Quận Bình Thạnh (Tháp Văn phòng",
+      "ring": "RING_1",
+      "tile_id": "T_E01_N01",
+      "x": 2129.02,
+      "z": -2258.37,
+      "ground_y": 4.003,
+      "plinth_offset": -0.5,
+      "height_m": 125.0,
+      "glb_name": "pearl_plaza_dien_bien_phu.glb",
+      "glb_rel": "vinhomes_binhthanh/pearl_plaza_dien_bien_phu.glb",
+      "size_bytes": 1718980,
+      "triangles": 7412,
+      "is_world_baked": false,
+      "cutout_radius_m": 45.4,
+      "span_m": [
+        76.0,
+        44.0
+      ],
+      "rotation_y": -0.5027,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 8.5,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        39.5,
+        23.5,
+        -0.5027
+      ]
+    },
+    {
+      "id": "president_place_q1",
+      "name": "President Place & Sailing Tower (Nguyễn Du – Pasteur)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": -69.72,
+      "z": 319.16,
+      "ground_y": 11.765,
+      "plinth_offset": -0.5,
+      "height_m": 90.0,
+      "glb_name": "president_place_q1.glb",
+      "glb_rel": "cbd_skyscrapers/president_place_q1.glb",
+      "size_bytes": 1641488,
+      "triangles": 8088,
+      "is_world_baked": false,
+      "cutout_radius_m": 30.7,
+      "span_m": [
+        40.7,
+        41.8
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 8.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        21.9,
+        22.4,
+        0.0
+      ]
+    },
+    {
+      "id": "quang_truong_trung_tam_thuthiem",
+      "name": "LM Quảng trường Trung tâm & Công viên Bờ sông Thủ Thiêm",
+      "ring": "RING_1",
+      "tile_id": "T_E01_S00",
+      "x": 1807.9,
+      "z": 586.2,
+      "ground_y": 2.398,
+      "plinth_offset": -0.5,
+      "height_m": 16.0,
+      "glb_name": "quang_truong_trung_tam_thuthiem.glb",
+      "glb_rel": "metro_thuthiem/quang_truong_trung_tam_thuthiem.glb",
+      "size_bytes": 1069180,
+      "triangles": 2544,
+      "is_world_baked": false,
+      "cutout_radius_m": 125.3,
+      "span_m": [
+        170.0,
+        180.0
+      ],
+      "rotation_y": 2.8798,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      },
+      "obb_cutout": [
+        86.5,
+        91.5,
+        2.8798
+      ]
+    },
+    {
+      "id": "rex_hotel_saigon",
+      "name": "LM Khách sạn Rex Sài Gòn",
+      "ring": "WAVE_2",
+      "tile_id": "T_E00_S00",
+      "x": 235.74,
+      "z": 468.66,
+      "ground_y": 8.003,
+      "plinth_offset": -0.5,
+      "height_m": 26.0,
+      "glb_name": "rex_hotel_saigon.glb",
+      "glb_rel": "heritage_q1/rex_hotel_saigon.glb",
+      "size_bytes": 651156,
+      "triangles": 11294,
+      "is_world_baked": false,
+      "cutout_radius_m": 61.5,
+      "span_m": [
+        91.1,
+        78.2
+      ],
+      "rotation_y": -0.7334,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        47.0,
+        40.6,
+        -0.7334
+      ]
+    },
+    {
+      "id": "ring3_nhontrach_interchange",
+      "name": "Nút giao Vành đai 3 – Cao tốc TP.HCM – Long Thành – Dầu Giây & Cụm Cầu N",
+      "ring": "RING_3",
+      "tile_id": "T_E08_S00",
+      "x": 15636.9,
+      "z": -665.7,
+      "ground_y": 4.0,
+      "plinth_offset": -0.35,
+      "height_m": 86.0,
+      "glb_name": "ring3_nhontrach_interchange.glb",
+      "glb_rel": "ring2_outer/ring3_nhontrach_interchange.glb",
+      "size_bytes": 621860,
+      "triangles": 25888,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        840.0,
+        680.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      }
+    },
+    {
+      "id": "riviera_point_phu_my_hung",
+      "name": "Riviera Point & The Infiniti (Ven sông Cả Cấm, Phường Tân Phú, Quận 7, T",
+      "ring": "RING_1",
+      "tile_id": "T_E02_S03",
+      "x": 3342.94,
+      "z": 5259.71,
+      "ground_y": 2.49,
+      "plinth_offset": -0.5,
+      "height_m": 136.0,
+      "glb_name": "riviera_point_phu_my_hung.glb",
+      "glb_rel": "south_and_aviation/riviera_point_phu_my_hung.glb",
+      "size_bytes": 486032,
+      "triangles": 9700,
+      "is_world_baked": false,
+      "cutout_radius_m": 94.3,
+      "span_m": [
+        184.0,
+        24.0
+      ],
+      "rotation_y": -1.3701,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 2.8,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        93.5,
+        13.5,
+        -1.3701
+      ]
+    },
+    {
+      "id": "saigon_centre_takashimaya",
+      "name": "Saigon Centre (Takashimaya)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 208.62,
+      "z": 728.68,
+      "ground_y": 7.083,
+      "plinth_offset": -0.5,
+      "height_m": 193.0,
+      "glb_name": "saigon_centre_takashimaya.glb",
+      "glb_rel": "cbd_skyscrapers/saigon_centre_takashimaya.glb",
+      "size_bytes": 3444660,
+      "triangles": 2028,
+      "is_world_baked": false,
+      "cutout_radius_m": 96.4,
+      "span_m": [
+        129.7,
+        138.6
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 8.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        66.3,
+        70.8,
+        0.0
+      ]
+    },
+    {
+      "id": "saigon_marina_ifc",
+      "name": "Saigon Marina IFC Ba Son",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 982.3,
+      "z": -285.5,
+      "ground_y": 3.262,
+      "plinth_offset": -0.5,
+      "height_m": 240.0,
+      "glb_name": "saigon_marina_ifc.glb",
+      "glb_rel": "cbd_skyscrapers/saigon_marina_ifc.glb",
+      "size_bytes": 1768652,
+      "triangles": 1678,
+      "is_world_baked": false,
+      "cutout_radius_m": 54.7,
+      "span_m": [
+        75.9,
+        74.6
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        39.5,
+        38.8,
+        0.0
+      ]
+    },
+    {
+      "id": "saigon_pearl_towers",
+      "name": "LM Tổ hợp Saigon Pearl (Ruby 1-2, Topaz 1-2, Sapphire 1-2 & Opal Tower 4",
+      "ring": "WAVE_2",
+      "tile_id": "T_E01_N01",
+      "x": 2181.48,
+      "z": -1250.05,
+      "ground_y": 4.176,
+      "plinth_offset": -0.5,
+      "height_m": 135.0,
+      "glb_name": "saigon_pearl_towers.glb",
+      "glb_rel": "vinhomes_binhthanh/saigon_pearl_towers.glb",
+      "size_bytes": 630008,
+      "triangles": 18104,
+      "is_world_baked": false,
+      "cutout_radius_m": 55.6,
+      "span_m": [
+        36.0,
+        102.0
+      ],
+      "rotation_y": 1.501,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.83,
+        "water_overlap_pct": 0.0,
+        "shift_m": 6.5,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        19.5,
+        52.5,
+        1.501
+      ]
+    },
+    {
+      "id": "saigon_prince_caravelle",
+      "name": "Khách sạn Caravelle Saigon (19-23 Công trường Lam Sơn) & Sheraton Saigon",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 532.04,
+      "z": 420.52,
+      "ground_y": 8.883,
+      "plinth_offset": -0.5,
+      "height_m": 96.0,
+      "glb_name": "saigon_prince_caravelle.glb",
+      "glb_rel": "cbd_skyscrapers/saigon_prince_caravelle.glb",
+      "size_bytes": 259528,
+      "triangles": 11244,
+      "is_world_baked": false,
+      "cutout_radius_m": 65.8,
+      "span_m": [
+        101.5,
+        79.1
+      ],
+      "rotation_y": -0.7641,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.89,
+        "water_overlap_pct": 0.0,
+        "shift_m": 10.9,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        52.2,
+        41.0,
+        -0.7641
+      ]
+    },
+    {
+      "id": "saigon_trade_center",
+      "name": "Saigon Trade Center (37 Tôn Đức Thắng)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 500.72,
+      "z": -471.75,
+      "ground_y": 12.0,
+      "plinth_offset": -0.5,
+      "height_m": 145.0,
+      "glb_name": "saigon_trade_center.glb",
+      "glb_rel": "cbd_skyscrapers/saigon_trade_center.glb",
+      "size_bytes": 1624952,
+      "triangles": 7252,
+      "is_world_baked": false,
+      "cutout_radius_m": 49.8,
+      "span_m": [
+        68.3,
+        68.4
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        35.6,
+        35.7,
+        0.0
+      ]
+    },
+    {
+      "id": "sala_sarimi_sarina_thuthiem",
+      "name": "LM KĐT Sala Thủ Thiêm (Quần thể Sadora 22-25 tầng, Sarimi 12 tầng, Sarin",
+      "ring": "WAVE_2",
+      "tile_id": "T_E01_S00",
+      "x": 2750.2,
+      "z": 893.1,
+      "ground_y": 2.429,
+      "plinth_offset": -0.5,
+      "height_m": 76.0,
+      "glb_name": "sala_sarimi_sarina_thuthiem.glb",
+      "glb_rel": "metro_thuthiem/sala_sarimi_sarina_thuthiem.glb",
+      "size_bytes": 481028,
+      "triangles": 10376,
+      "is_world_baked": false,
+      "cutout_radius_m": 75.0,
+      "span_m": [
+        45.0,
+        140.0
+      ],
+      "rotation_y": 0.4363,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.01,
+        "water_overlap_pct": 0.0,
+        "shift_m": 5.8,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        24.0,
+        71.5,
+        0.4363
+      ]
+    },
+    {
+      "id": "sc_vivocity_q7",
+      "name": "LM Trung tâm Thương mại SC VivoCity Quận 7 (1058 Nguyễn Văn Linh — Khối ",
+      "ring": "WAVE_2",
+      "tile_id": "T_E00_S03",
+      "x": 507.58,
+      "z": 5510.88,
+      "ground_y": 3.184,
+      "plinth_offset": -0.5,
+      "height_m": 25.0,
+      "glb_name": "sc_vivocity_q7.glb",
+      "glb_rel": "south_and_aviation/sc_vivocity_q7.glb",
+      "size_bytes": 2281792,
+      "triangles": 6172,
+      "is_world_baked": false,
+      "cutout_radius_m": 108.7,
+      "span_m": [
+        202.0,
+        72.0
+      ],
+      "rotation_y": 0.1937,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        102.5,
+        37.5,
+        0.1937
+      ]
+    },
+    {
+      "id": "shtp_vnu_thuduc",
+      "name": "Khu Công nghệ cao SHTP & ĐHQG TP.HCM",
+      "ring": "RING_2",
+      "tile_id": "T_E06_N05",
+      "x": 11060.7,
+      "z": -10627.8,
+      "ground_y": 21.0,
+      "plinth_offset": -0.5,
+      "height_m": 57.1,
+      "glb_name": "shtp_vnu_thuduc.glb",
+      "glb_rel": "ring2_outer/shtp_vnu_thuduc.glb",
+      "size_bytes": 2269504,
+      "triangles": 6258,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        4270.7,
+        3715.1
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      }
+    },
+    {
+      "id": "soho_riverview_binh_thanh",
+      "name": "Soho Riverview & Cantavil Hoàn Cầu (Ven rạch Văn Thánh, Quận Bình Thạnh,",
+      "ring": "RING_1",
+      "tile_id": "T_E01_N01",
+      "x": 2023.69,
+      "z": -2063.95,
+      "ground_y": 3.7,
+      "plinth_offset": -0.5,
+      "height_m": 62.0,
+      "glb_name": "soho_riverview_binh_thanh.glb",
+      "glb_rel": "vinhomes_binhthanh/soho_riverview_binh_thanh.glb",
+      "size_bytes": 2209936,
+      "triangles": 4660,
+      "is_world_baked": false,
+      "cutout_radius_m": 28.1,
+      "span_m": [
+        50.0,
+        18.0
+      ],
+      "rotation_y": 1.2217,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 45.0,
+        "moved_from_prev_m": 143.7
+      },
+      "obb_cutout": [
+        26.5,
+        10.5,
+        1.2217
+      ]
+    },
+    {
+      "id": "sunrise_city_north_central_south",
+      "name": "LM Tổ hợp Sunrise City (12 Tháp Nguyễn Hữu Thọ)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S02",
+      "x": 219.4,
+      "z": 4065.28,
+      "ground_y": 3.709,
+      "plinth_offset": -0.5,
+      "height_m": 122.0,
+      "glb_name": "sunrise_city_north_central_south.glb",
+      "glb_rel": "south_and_aviation/sunrise_city_north_central_south.glb",
+      "size_bytes": 610468,
+      "triangles": 5772,
+      "is_world_baked": false,
+      "cutout_radius_m": 61.1,
+      "span_m": [
+        68.0,
+        98.0
+      ],
+      "rotation_y": -0.1745,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.02,
+        "shift_m": 35.9,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        35.5,
+        50.5,
+        -0.1745
+      ]
+    },
+    {
+      "id": "sunwah_pearl_binh_thanh",
+      "name": "LM Sunwah Pearl (White House, Silver House, Golden House)",
+      "ring": "RING_1",
+      "tile_id": "T_E01_N01",
+      "x": 2047.01,
+      "z": -1072.9,
+      "ground_y": 3.503,
+      "plinth_offset": -0.5,
+      "height_m": 164.7,
+      "glb_name": "sunwah_pearl_binh_thanh.glb",
+      "glb_rel": "vinhomes_binhthanh/sunwah_pearl_binh_thanh.glb",
+      "size_bytes": 528588,
+      "triangles": 6420,
+      "is_world_baked": false,
+      "cutout_radius_m": 39.1,
+      "span_m": [
+        68.0,
+        32.0
+      ],
+      "rotation_y": -1.0123,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.7,
+        "water_overlap_pct": 0.0,
+        "shift_m": 12.1,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        35.5,
+        17.5,
+        -1.0123
+      ]
+    },
+    {
+      "id": "sunwah_tower",
+      "name": "Cao ốc Sun Wah Tower (115 Nguyễn Huệ, Phường Bến Nghé, Quận 1)",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 497.93,
+      "z": 530.81,
+      "ground_y": 8.547,
+      "plinth_offset": -0.5,
+      "height_m": 92.0,
+      "glb_name": "sunwah_tower.glb",
+      "glb_rel": "cbd_skyscrapers/sunwah_tower.glb",
+      "size_bytes": 871264,
+      "triangles": 15924,
+      "is_world_baked": false,
+      "cutout_radius_m": 36.1,
+      "span_m": [
+        50.5,
+        47.3
+      ],
+      "rotation_y": -0.7486,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        26.8,
+        25.1,
+        -0.7486
+      ]
+    },
+    {
+      "id": "suoitien_metro_depot",
+      "name": "KDL Văn hóa Suối Tiên & Depot Long Bình Metro 1",
+      "ring": "RING_2",
+      "tile_id": "T_E06_N05",
+      "x": 11318.3,
+      "z": -9600.5,
+      "ground_y": 17.33,
+      "plinth_offset": -0.5,
+      "height_m": 87.8,
+      "glb_name": "suoitien_metro_depot.glb",
+      "glb_rel": "ring2_outer/suoitien_metro_depot.glb",
+      "size_bytes": 2211056,
+      "triangles": 24150,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        3834.9,
+        2912.8
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      }
+    },
+    {
+      "id": "tansonnhhat_airfield_full",
+      "name": "Cảng Hàng không Quốc tế Tân Sơn Nhất (T1/T2/T3)",
+      "ring": "RING_2",
+      "tile_id": "T_W02_N02",
+      "x": -4675.3,
+      "z": -4299.7,
+      "ground_y": 9.55,
+      "plinth_offset": -0.2,
+      "height_m": 56.4,
+      "glb_name": "tansonnhhat_airfield_full.glb",
+      "glb_rel": "ring2_outer/tansonnhhat_airfield_full.glb",
+      "size_bytes": 486616,
+      "triangles": 19072,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        4792.3,
+        3256.5
+      ],
+      "rotation_y": -0.0632,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_AIRFIELD",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      }
+    },
+    {
+      "id": "thao_dien_masteri_complex",
+      "name": "LM Masteri Thảo Điền (4 Tháp Đôi T1–T4 41-45 tầng, TTTM Vincom Mega Mall",
+      "ring": "WAVE_2",
+      "tile_id": "T_E02_N01",
+      "x": 4563.06,
+      "z": -2521.84,
+      "ground_y": 3.214,
+      "plinth_offset": -0.5,
+      "height_m": 146.9,
+      "glb_name": "thao_dien_masteri_complex.glb",
+      "glb_rel": "vinhomes_binhthanh/thao_dien_masteri_complex.glb",
+      "size_bytes": 624828,
+      "triangles": 15696,
+      "is_world_baked": false,
+      "cutout_radius_m": 98.1,
+      "span_m": [
+        185.0,
+        56.0
+      ],
+      "rotation_y": 0.2094,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.99,
+        "water_overlap_pct": 0.0,
+        "shift_m": 11.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        94.0,
+        29.5,
+        0.2094
+      ]
+    },
+    {
+      "id": "the_lancaster_le_thanh_ton",
+      "name": "The Lancaster & Miss Áo Dài Building",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 605.26,
+      "z": -112.34,
+      "ground_y": 10.933,
+      "plinth_offset": -0.5,
+      "height_m": 90.0,
+      "glb_name": "the_lancaster_le_thanh_ton.glb",
+      "glb_rel": "cbd_skyscrapers/the_lancaster_le_thanh_ton.glb",
+      "size_bytes": 1633996,
+      "triangles": 8028,
+      "is_world_baked": false,
+      "cutout_radius_m": 26.5,
+      "span_m": [
+        35.0,
+        35.6
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 10.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        19.0,
+        19.3,
+        0.0
+      ]
+    },
+    {
+      "id": "the_manor_officetel",
+      "name": "The Manor 1 & 2 Officetel (89–91 Nguyễn Hữu Cảnh, Phường 22, Quận Bình T",
+      "ring": "RING_1",
+      "tile_id": "T_E01_N01",
+      "x": 1998.52,
+      "z": -1578.38,
+      "ground_y": 4.491,
+      "plinth_offset": -0.5,
+      "height_m": 103.0,
+      "glb_name": "the_manor_officetel.glb",
+      "glb_rel": "vinhomes_binhthanh/the_manor_officetel.glb",
+      "size_bytes": 99384,
+      "triangles": 19728,
+      "is_world_baked": false,
+      "cutout_radius_m": 39.1,
+      "span_m": [
+        68.0,
+        32.0
+      ],
+      "rotation_y": 0.2932,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        35.5,
+        17.5,
+        0.2932
+      ]
+    },
+    {
+      "id": "the_metropole_thuthiem",
+      "name": "The Metropole Thủ Thiêm (The Galleria, The Crest, The Opera & The Hallma",
+      "ring": "RING_1",
+      "tile_id": "T_E01_S00",
+      "x": 1469.27,
+      "z": 248.73,
+      "ground_y": 3.474,
+      "plinth_offset": -0.5,
+      "height_m": 90.0,
+      "glb_name": "the_metropole_thuthiem.glb",
+      "glb_rel": "metro_thuthiem/the_metropole_thuthiem.glb",
+      "size_bytes": 99356,
+      "triangles": 17948,
+      "is_world_baked": false,
+      "cutout_radius_m": 79.7,
+      "span_m": [
+        128.0,
+        90.0
+      ],
+      "rotation_y": 1.117,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        65.5,
+        46.5,
+        1.117
+      ]
+    },
+    {
+      "id": "the_nassim_thao_dien",
+      "name": "LM The Nassim & Q2 Thao Dien",
+      "ring": "RING_1",
+      "tile_id": "T_E02_N01",
+      "x": 4907.04,
+      "z": -2803.36,
+      "ground_y": 4.678,
+      "plinth_offset": -0.5,
+      "height_m": 102.0,
+      "glb_name": "the_nassim_thao_dien.glb",
+      "glb_rel": "vinhomes_binhthanh/the_nassim_thao_dien.glb",
+      "size_bytes": 469300,
+      "triangles": 24664,
+      "is_world_baked": false,
+      "cutout_radius_m": 44.8,
+      "span_m": [
+        66.0,
+        56.0
+      ],
+      "rotation_y": 0.2094,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.18,
+        "water_overlap_pct": 0.07,
+        "shift_m": 15.3,
+        "moved_from_prev_m": 18.2
+      },
+      "obb_cutout": [
+        34.5,
+        29.5,
+        0.2094
+      ]
+    },
+    {
+      "id": "the_peak_midtown_pmh",
+      "name": "LM Phú Mỹ Hưng Midtown (The Grande, Symphony, Signature, Peak)",
+      "ring": "RING_1",
+      "tile_id": "T_E02_S03",
+      "x": 3226.58,
+      "z": 6127.35,
+      "ground_y": 3.201,
+      "plinth_offset": -0.5,
+      "height_m": 112.0,
+      "glb_name": "the_peak_midtown_pmh.glb",
+      "glb_rel": "south_and_aviation/the_peak_midtown_pmh.glb",
+      "size_bytes": 302472,
+      "triangles": 13012,
+      "is_world_baked": false,
+      "cutout_radius_m": 62.2,
+      "span_m": [
+        102.0,
+        66.0
+      ],
+      "rotation_y": -1.021,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 3.32,
+        "water_overlap_pct": 0.0,
+        "shift_m": 43.8,
+        "moved_from_prev_m": 6.8
+      },
+      "obb_cutout": [
+        52.5,
+        34.5,
+        -1.021
+      ]
+    },
+    {
+      "id": "the_river_thuthiem_zeit",
+      "name": "The River Thủ Thiêm & Thủ Thiêm Zeit River (Đại lộ Vòng Cung, KĐT Thủ Th",
+      "ring": "RING_1",
+      "tile_id": "T_E01_S00",
+      "x": 2225.78,
+      "z": -323.64,
+      "ground_y": 3.162,
+      "plinth_offset": -0.5,
+      "height_m": 115.0,
+      "glb_name": "the_river_thuthiem_zeit.glb",
+      "glb_rel": "metro_thuthiem/the_river_thuthiem_zeit.glb",
+      "size_bytes": 464396,
+      "triangles": 6132,
+      "is_world_baked": false,
+      "cutout_radius_m": 98.8,
+      "span_m": [
+        85.0,
+        175.0
+      ],
+      "rotation_y": 0.5585,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        44.0,
+        89.0,
+        0.5585
+      ]
+    },
+    {
+      "id": "the_vista_an_phu",
+      "name": "Tổ hợp The Vista An Phú & Vista Verde — 628C Võ Nguyên Giáp (Xa lộ Hà Nộ",
+      "ring": "RING_1",
+      "tile_id": "T_E03_N01",
+      "x": 5723.74,
+      "z": -2880.11,
+      "ground_y": 3.875,
+      "plinth_offset": -0.5,
+      "height_m": 102.0,
+      "glb_name": "the_vista_an_phu.glb",
+      "glb_rel": "vinhomes_binhthanh/the_vista_an_phu.glb",
+      "size_bytes": 584608,
+      "triangles": 6844,
+      "is_world_baked": false,
+      "cutout_radius_m": 87.7,
+      "span_m": [
+        150.0,
+        85.0
+      ],
+      "rotation_y": 0.6981,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        76.5,
+        44.0,
+        0.6981
+      ]
+    },
+    {
+      "id": "thuthiem_exhibition_and_tower",
+      "name": "Trung tâm Triển lãm Quy hoạch & Tháp Điểm Nhấn Khu Đô Thị Mới Thủ Thiêm",
+      "ring": "RING_1",
+      "tile_id": "T_E01_S00",
+      "x": 1409.5,
+      "z": 423.9,
+      "ground_y": 3.393,
+      "plinth_offset": -0.5,
+      "height_m": 168.0,
+      "glb_name": "thuthiem_exhibition_and_tower.glb",
+      "glb_rel": "metro_thuthiem/thuthiem_exhibition_and_tower.glb",
+      "size_bytes": 635624,
+      "triangles": 3428,
+      "is_world_baked": false,
+      "cutout_radius_m": 47.4,
+      "span_m": [
+        80.0,
+        45.0
+      ],
+      "rotation_y": 2.9671,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        41.5,
+        24.0,
+        2.9671
+      ]
+    },
+    {
+      "id": "times_square_nguyen_hue",
+      "name": "Times Square Nguyễn Huệ",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 633.77,
+      "z": 643.93,
+      "ground_y": 8.341,
+      "plinth_offset": -0.5,
+      "height_m": 164.9,
+      "glb_name": "times_square_nguyen_hue.glb",
+      "glb_rel": "cbd_skyscrapers/times_square_nguyen_hue.glb",
+      "size_bytes": 1803652,
+      "triangles": 1680,
+      "is_world_baked": false,
+      "cutout_radius_m": 60.8,
+      "span_m": [
+        83.4,
+        84.2
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        43.2,
+        43.6,
+        0.0
+      ]
+    },
+    {
+      "id": "ubnd_tphcm",
+      "name": "Trụ sở HĐND & UBND TP.HCM",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 216.3,
+      "z": 353.34,
+      "ground_y": 8.781,
+      "plinth_offset": -0.5,
+      "height_m": 32.0,
+      "glb_name": "ubnd_tphcm.glb",
+      "glb_rel": "heritage_q1/ubnd_tphcm.glb",
+      "size_bytes": 2886524,
+      "triangles": 3134,
+      "is_world_baked": false,
+      "cutout_radius_m": 81.2,
+      "span_m": [
+        108.6,
+        116.8
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        55.8,
+        59.9,
+        0.0
+      ]
+    },
+    {
+      "id": "vanphuc_binhloi_cluster",
+      "name": "KĐT Vạn Phúc City – Cầu Bình Lợi – Cầu SG 2",
+      "ring": "RING_2",
+      "tile_id": "T_E01_N02",
+      "x": 1098.6,
+      "z": -4995.0,
+      "ground_y": 0.8,
+      "plinth_offset": -0.2,
+      "height_m": 50.3,
+      "glb_name": "vanphuc_binhloi_cluster.glb",
+      "glb_rel": "ring2_outer/vanphuc_binhloi_cluster.glb",
+      "size_bytes": 171252,
+      "triangles": 8956,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        2960.2,
+        5268.9
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      }
+    },
+    {
+      "id": "vietcombank_tower",
+      "name": "Vietcombank Tower",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 717.56,
+      "z": 452.81,
+      "ground_y": 5.47,
+      "plinth_offset": -0.5,
+      "height_m": 206.0,
+      "glb_name": "vietcombank_tower.glb",
+      "glb_rel": "cbd_skyscrapers/vietcombank_tower.glb",
+      "size_bytes": 1961256,
+      "triangles": 1068,
+      "is_world_baked": false,
+      "cutout_radius_m": 41.6,
+      "span_m": [
+        61.1,
+        52.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 4.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        32.0,
+        27.5,
+        0.0
+      ]
+    },
+    {
+      "id": "viettel_complex_cmt8_q10",
+      "name": "Tổ hợp Viettel Complex (285 Cách Mạng Tháng Tám, Phường 12, Quận 10, TP.",
+      "ring": "RING_1",
+      "tile_id": "T_W01_S00",
+      "x": -2088.4,
+      "z": 229.1,
+      "ground_y": 7.275,
+      "plinth_offset": -0.5,
+      "height_m": 130.0,
+      "glb_name": "viettel_complex_cmt8_q10.glb",
+      "glb_rel": "cbd_skyscrapers/viettel_complex_cmt8_q10.glb",
+      "size_bytes": 1698896,
+      "triangles": 6948,
+      "is_world_baked": false,
+      "cutout_radius_m": 59.7,
+      "span_m": [
+        88.3,
+        75.7
+      ],
+      "rotation_y": 1.1238,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        45.6,
+        39.4,
+        1.1238
+      ]
+    },
+    {
+      "id": "vincom_center_dong_khoi",
+      "name": "Vincom Center Đồng Khởi",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 317.42,
+      "z": 180.03,
+      "ground_y": 10.246,
+      "plinth_offset": -0.5,
+      "height_m": 105.0,
+      "glb_name": "vincom_center_dong_khoi.glb",
+      "glb_rel": "cbd_skyscrapers/vincom_center_dong_khoi.glb",
+      "size_bytes": 1691944,
+      "triangles": 9784,
+      "is_world_baked": false,
+      "cutout_radius_m": 69.6,
+      "span_m": [
+        96.9,
+        95.8
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        50.0,
+        49.4,
+        0.0
+      ]
+    },
+    {
+      "id": "vinhomes_cangio_green_paradise",
+      "name": "Siêu Đô thị Du lịch Biển Vinhomes Green Paradise Cần Giờ 2.870 ha, Tháp ",
+      "ring": "RING_3",
+      "tile_id": "T_E13_S21",
+      "x": 26079.6,
+      "z": 42858.5,
+      "ground_y": 4.0,
+      "plinth_offset": -0.35,
+      "height_m": 540.0,
+      "glb_name": "vinhomes_cangio_green_paradise.glb",
+      "glb_rel": "ring2_outer/vinhomes_cangio_green_paradise.glb",
+      "size_bytes": 947056,
+      "triangles": 31636,
+      "is_world_baked": false,
+      "cutout_radius_m": 0.0,
+      "span_m": [
+        960.0,
+        960.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      }
+    },
+    {
+      "id": "vinhomes_central_park_cluster",
+      "name": "Cụm Tháp & Cầu Vượt Bộ Hành Vinhomes Central Park",
+      "ring": "RING_1",
+      "tile_id": "T_E01_N01",
+      "x": 2522.89,
+      "z": -1433.0,
+      "ground_y": 3.287,
+      "plinth_offset": -0.5,
+      "height_m": 184.0,
+      "glb_name": "vinhomes_central_park_cluster.glb",
+      "glb_rel": "vinhomes_binhthanh/vinhomes_central_park_cluster.glb",
+      "size_bytes": 637380,
+      "triangles": 3944,
+      "is_world_baked": false,
+      "cutout_radius_m": 99.1,
+      "span_m": [
+        125.0,
+        150.0
+      ],
+      "rotation_y": 0.1745,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 16.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        64.0,
+        76.5,
+        0.1745
+      ]
+    },
+    {
+      "id": "vinhomes_grandpark",
+      "name": "Vinhomes Grand Park & Công viên Ánh sáng 36ha",
+      "ring": "RING_2",
+      "tile_id": "T_E07_N03",
+      "x": 15397.7,
+      "z": -6784.6,
+      "ground_y": 4.5,
+      "plinth_offset": -0.5,
+      "height_m": 114.9,
+      "glb_name": "vinhomes_grandpark.glb",
+      "glb_rel": "ring2_outer/vinhomes_grandpark.glb",
+      "size_bytes": 387496,
+      "triangles": 9898,
+      "is_world_baked": false,
+      "cutout_radius_m": 179.5,
+      "span_m": [
+        280.0,
+        220.0
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "MEGA_CLUSTER",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0
+      },
+      "obb_cutout": [
+        141.5,
+        111.5,
+        0.0
+      ]
+    },
+    {
+      "id": "vpbank_saigon_tower",
+      "name": "VPBank Saigon Tower (Riverfront — 3A–3B Tôn Đức Thắng, Phường Bến Nghé, ",
+      "ring": "RING_1",
+      "tile_id": "T_E00_S00",
+      "x": 885.7,
+      "z": 47.78,
+      "ground_y": 3.596,
+      "plinth_offset": -0.5,
+      "height_m": 118.0,
+      "glb_name": "vpbank_saigon_tower.glb",
+      "glb_rel": "cbd_skyscrapers/vpbank_saigon_tower.glb",
+      "size_bytes": 1695020,
+      "triangles": 4228,
+      "is_world_baked": false,
+      "cutout_radius_m": 37.0,
+      "span_m": [
+        51.8,
+        48.6
+      ],
+      "rotation_y": 0.0,
+      "scale_xz": 1.0,
+      "spatial_qa": {
+        "category": "BUILDING",
+        "passed": true,
+        "road_overlap_pct": 0.0,
+        "water_overlap_pct": 0.0,
+        "shift_m": 0.0,
+        "moved_from_prev_m": 0.0
+      },
+      "obb_cutout": [
+        27.4,
+        25.8,
+        0.0
+      ]
+    }
+  ],
+  "spatial_qa_summary": {
+    "audited_at_utc": "2026-12-01T16:12:56.575810+00:00",
+    "total_landmarks": 123,
+    "bridges_total": 12,
+    "bridges_misaligned_before": 11,
+    "bridges_misaligned_after": 0,
+    "buildings_road_intrusion_gt5pct_before": 71,
+    "buildings_road_intrusion_gt5pct_after": 1,
+    "buildings_water_intrusion_gt5pct_before": 2,
+    "buildings_water_intrusion_gt5pct_after": 0
+  }
+}

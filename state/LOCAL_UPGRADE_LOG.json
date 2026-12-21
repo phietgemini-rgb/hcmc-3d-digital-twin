@@ -1,0 +1,1383 @@
+{
+  "project": "HCMC_3D_DIGITAL_TWIN",
+  "repo_url": "https://github.com/phietgemini-rgb/hcmc-3d-digital-twin.git",
+  "live_url": "https://phietgemini-rgb.github.io/hcmc-3d-digital-twin/",
+  "size_budget_hard_limit_mb": 995.0,
+  "last_updated_utc": "2026-12-15T16:48:25Z",
+  "current_publish_size_mb": 884.59,
+  "in_progress": null,
+  "completed": [
+    {
+      "cycle_id": "0.1",
+      "phase": "PHASE_0_BUDGET_RELEASE",
+      "title": "Tích hợp DRACOLoader r128 offline, xây dựng optimize_glb_bundle.py và nén lô 13 microblocks",
+      "completed_at_utc": "2026-12-04T06:58:00Z",
+      "size_before_mb": 938.69,
+      "size_after_mb": 895.89,
+      "saved_mb": 42.8,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "microblocks_compressed": 13,
+        "webgl_tris_range": "10.7M-13.5M"
+      },
+      "files": [
+        "index.html",
+        "js/hcmc_viewer.js",
+        "js/vendor/DRACOLoader.js",
+        "js/vendor/draco/draco_decoder.js",
+        "js/vendor/draco/draco_decoder.wasm",
+        "js/vendor/draco/draco_wasm_wrapper.js",
+        "scripts/draco_compress_worker.mjs",
+        "scripts/optimize_glb_bundle.py",
+        "scripts/sync_from_drive.py",
+        "scripts/qa_visual_suite.py",
+        "scripts/drive_state.json",
+        "api/world-index.json",
+        "assets/microblocks/*.glb"
+      ],
+      "commit_hash": "2be764f",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "0.2",
+      "phase": "PHASE_0_BUDGET_RELEASE",
+      "title": "NÃ©n Draco + tá»‘i Æ°u texture cuá»‘n chiáº¿u 143/143 Ã´ ná»n (assets/tiles/*.glb)",
+      "completed_at_utc": "2026-12-04T07:07:00Z",
+      "size_before_mb": 895.89,
+      "size_after_mb": 445.37,
+      "saved_mb": 450.52,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "tiles_compressed": 143,
+        "webgl_tris_range": "10.5M-13.5M"
+      },
+      "files": [
+        "assets/tiles/*.glb",
+        "scripts/drive_state.json",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "669e0c7",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "0.3",
+      "phase": "PHASE_0_BUDGET_RELEASE",
+      "title": "NÃ©n Draco + tá»‘i Æ°u texture cuá»‘n chiáº¿u 123/123 landmarks (assets/landmarks/*.glb), giáº£i phÃ³ng 645 MB",
+      "completed_at_utc": "2026-12-04T07:09:00Z",
+      "size_before_mb": 445.37,
+      "size_after_mb": 293.56,
+      "saved_mb": 151.81,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "landmarks_compressed": 123,
+        "webgl_tris_range": "10.7M-13.5M"
+      },
+      "files": [
+        "assets/landmarks/*.glb",
+        "scripts/optimize_glb_bundle.py",
+        "scripts/sync_from_drive.py",
+        "scripts/drive_state.json",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "ed79766",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "1.1",
+      "phase": "PHASE_1_Q1_MICROBLOCKS_AND_HEROES",
+      "title": "Dá»±ng má»›i & tá»‘i Æ°u 3 microblocks cuá»‘i cÃ¹ng (C1_R1, C0_R2, C0_R3) Ä‘áº¡t 16/16 lÃµi CBD Quáº­n 1",
+      "completed_at_utc": "2026-12-04T07:17:00Z",
+      "size_before_mb": 293.56,
+      "size_after_mb": 302.12,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "microblocks_total": 16,
+        "new_blocks_tris": {
+          "M_E00_S00_C1_R1": 45878,
+          "M_E00_S00_C0_R2": 43719,
+          "M_E00_S00_C0_R3": 27109
+        },
+        "drive_synced_raw": true
+      },
+      "files": [
+        "scripts/build_lod3_microblock.py",
+        "assets/microblocks/M_E00_S00_C1_R1.glb",
+        "assets/microblocks/M_E00_S00_C0_R2.glb",
+        "assets/microblocks/M_E00_S00_C0_R3.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "39794c6",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "1.2",
+      "phase": "PHASE_1_Q1_MICROBLOCKS_AND_HEROES",
+      "title": "NÃ¢ng cáº¥p 3 Hero Landmarks Æ°u tiÃªn Ä‘áº§u tiÃªn lÃªn chuáº©n HERO_LOD3_PBR: times_square_nguyen_hue, bao_tang_chung_tich, cau_khanh_hoi",
+      "completed_at_utc": "2026-12-04T07:26:00Z",
+      "size_before_mb": 302.12,
+      "size_after_mb": 307.92,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "landmarks_tris": {
+          "times_square_nguyen_hue": 48776,
+          "bao_tang_chung_tich": 23750,
+          "cau_khanh_hoi": 47414
+        },
+        "drive_synced_raw": true
+      },
+      "files": [
+        "scripts/build_hero_landmarks_pbr.py",
+        "assets/landmarks/times_square_nguyen_hue.glb",
+        "assets/landmarks/bao_tang_chung_tich.glb",
+        "assets/landmarks/cau_khanh_hoi.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "eec8dd6",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "1.3",
+      "phase": "PHASE_1_Q1_MICROBLOCKS_AND_HEROES",
+      "title": "Nâng cấp 3 Hero Landmarks Thủ Thiêm & TSN lên HERO_LOD3_PBR",
+      "completed_at_utc": "2026-12-04T07:28:00Z",
+      "size_before_mb": 307.92,
+      "size_after_mb": 313.33,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "landmarks_tris": {
+          "quang_truong_trung_tam_thuthiem": 72776,
+          "nha_hat_giao_huong_thuthiem": 30206,
+          "tan_son_nhat_terminals_t1_t2_t3": 37518
+        },
+        "drive_synced_raw": true
+      },
+      "files": [
+        "assets/landmarks/quang_truong_trung_tam_thuthiem.glb",
+        "assets/landmarks/nha_hat_giao_huong_thuthiem.glb",
+        "assets/landmarks/tan_son_nhat_terminals_t1_t2_t3.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "9f4287b",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "1.4",
+      "phase": "PHASE_1_Q1_MICROBLOCKS_AND_HEROES",
+      "title": "Hoàn tất Top 10 Priority: crescent_mall_secc_pmh, nha_hat_hoa_binh, sc_vivocity_q7, lotter_mart_q7_nam_sai_gon lên HERO_LOD3_PBR",
+      "completed_at_utc": "2026-12-04T07:30:00Z",
+      "size_before_mb": 313.33,
+      "size_after_mb": 321.87,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "landmarks_tris": {
+          "crescent_mall_secc_pmh": 41640,
+          "nha_hat_hoa_binh": 26950,
+          "sc_vivocity_q7": 41580,
+          "lotter_mart_q7_nam_sai_gon": 41640
+        },
+        "drive_synced_raw": true
+      },
+      "files": [
+        "assets/landmarks/crescent_mall_secc_pmh.glb",
+        "assets/landmarks/nha_hat_hoa_binh.glb",
+        "assets/landmarks/sc_vivocity_q7.glb",
+        "assets/landmarks/lotter_mart_q7_nam_sai_gon.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "4ab6591",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "1.5",
+      "phase": "PHASE_1_Q1_MICROBLOCKS_AND_HEROES",
+      "title": "Nâng cấp 10 Cầu vượt sông & Hạ tầng Metro lên HERO_LOD3_PBR",
+      "completed_at_utc": "2026-12-04T07:31:00Z",
+      "size_before_mb": 321.87,
+      "size_after_mb": 341.67,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "upgraded_count": 10
+      },
+      "files": [
+        "assets/landmarks/cau_*.glb",
+        "assets/landmarks/ga_ben_thanh_skylight.glb",
+        "assets/landmarks/metro_line1_elevated_stations_viaduct.glb",
+        "assets/landmarks/ham_thu_thiem_portal_q1_tt.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "9cf804d",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "1.6",
+      "phase": "PHASE_1_Q1_MICROBLOCKS_AND_HEROES",
+      "title": "NÃ¢ng cáº¥p 14 cÃ´ng trÃ¬nh Di sáº£n, VÄƒn hÃ³a, Äáº¡i há»c, Y táº¿ & TTTM TÃ¢y SG lÃªn HERO_LOD3_PBR",
+      "completed_at_utc": "2026-12-04T07:33:00Z",
+      "size_before_mb": 341.67,
+      "size_after_mb": 371.66,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "upgraded_count": 14
+      },
+      "files": [
+        "assets/landmarks/*.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "efdcafe",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "1.7",
+      "phase": "PHASE_1_Q1_MICROBLOCKS_AND_HEROES",
+      "title": "HoÃ n táº¥t 66/66 Hero Landmarks < 1MB lÃªn chuáº©n HERO_LOD3_PBR (32 thÃ¡p cao táº§ng, cá»¥m Ä‘Ã´ thá»‹ & 3 Ä‘áº¡i cá»¥m ngoáº¡i vi)",
+      "completed_at_utc": "2026-12-04T07:36:00Z",
+      "size_before_mb": 371.66,
+      "size_after_mb": 430.01,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "upgraded_count": 32,
+        "total_hero_lod3_upgraded": 66
+      },
+      "files": [
+        "assets/landmarks/*.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "7bf0843",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "2.1",
+      "phase": "PHASE_2_WEBGL_AAA_ENGINE",
+      "title": "Mặt nước sông Sài Gòn & kênh rạch siêu thực (Custom GLSL onBeforeCompile sóng đa tầng + Fresnel + độ sâu phù sa + phản chiếu đêm) & công tắc UI + Quality Tier",
+      "completed_at_utc": "2026-12-04T07:38:00Z",
+      "size_before_mb": 430.01,
+      "size_after_mb": 430.02,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "webgl_tris_range": "10.8M-14.3M"
+      },
+      "files": [
+        "js/pbr_studio_engine.js",
+        "js/hcmc_viewer.js",
+        "index.html",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "c23062d",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "2.2",
+      "phase": "PHASE_2_WEBGL_AAA_ENGINE",
+      "title": "Khí quyển Rayleigh/Mie 10.77°N, mây tầng trôi chậm, Contact AO chân công trình, Light-Space Texel Snapping bóng đổ & đèn đêm biểu tượng",
+      "completed_at_utc": "2026-12-04T07:47:00Z",
+      "size_before_mb": 430.02,
+      "size_after_mb": 430.03,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "webgl_tris_range": "10.8M-14.3M"
+      },
+      "files": [
+        "js/pbr_studio_engine.js",
+        "js/hcmc_viewer.js",
+        "index.html",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "b3dac1b",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "2.3",
+      "phase": "PHASE_2_WEBGL_AAA_ENGINE",
+      "title": "Sức sống đô thị thời gian thực (GPU InstancedMesh: xe cộ đèn pha/hậu trên 48 đại lộ, tàu buýt sông + vệt sóng trên sông Sài Gòn & gió đung đưa tán cây 3D)",
+      "completed_at_utc": "2026-12-04T07:51:00Z",
+      "size_before_mb": 430.03,
+      "size_after_mb": 430.06,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "webgl_tris_range": "10.8M-14.3M"
+      },
+      "files": [
+        "assets/gis/city_life_corridors.json",
+        "scripts/build_city_life_corridors.py",
+        "js/pbr_studio_engine.js",
+        "js/hcmc_viewer.js",
+        "index.html",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "5d94f36",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "2.4",
+      "phase": "PHASE_2_WEBGL_AAA_ENGINE",
+      "title": "Nâng cấp chi tiết mái, khối kỹ thuật sân thượng (tum thang máy & chiller kim loại neo chuẩn mặt mái) và tinh chỉnh PBR kính Low-E 143 ô nền (0% map caro)",
+      "completed_at_utc": "2026-12-04T07:55:00Z",
+      "size_before_mb": 430.06,
+      "size_after_mb": 430.07,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "webgl_tris_range": "11.0M-15.0M"
+      },
+      "files": [
+        "js/pbr_studio_engine.js",
+        "js/hcmc_viewer.js",
+        "index.html",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "6600716",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "3.1",
+      "phase": "PHASE_3_HCMC_MICROBLOCKS_EXPANSION",
+      "title": "Mở rộng 4 tiểu ô LOD3 PBR đầu tiên tại Thủ Thiêm (T_E01_S00: C0_R0, C1_R0, C3_R0, C0_R3) + bảo toàn toàn vẹn mặt sông Sài Gòn",
+      "completed_at_utc": "2026-12-04T08:02:00Z",
+      "size_before_mb": 430.07,
+      "size_after_mb": 440.83,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "microblocks_total": 20
+      },
+      "files": [
+        "scripts/build_lod3_microblock.py",
+        "scripts/sync_from_drive.py",
+        "scripts/capture_single_view.py",
+        "js/hcmc_viewer.js",
+        "assets/microblocks/M_E01_S00_*.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "67e76b0",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "3.2",
+      "phase": "PHASE_3_HCMC_MICROBLOCKS_EXPANSION",
+      "title": "Mở rộng 4 tiểu ô LOD3 PBR tại Bình Thạnh / Landmark 81 (T_E01_N01: C0_R1, C0_R2, C0_R3, C1_R3)",
+      "completed_at_utc": "2026-12-04T08:05:00Z",
+      "size_before_mb": 440.83,
+      "size_after_mb": 453.95,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "microblocks_total": 24
+      },
+      "files": [
+        "assets/microblocks/M_E01_N01_*.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "9601469",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "3.3",
+      "phase": "PHASE_3_HCMC_MICROBLOCKS_EXPANSION",
+      "title": "Mở rộng 4 tiểu ô LOD3 PBR tại Quận 3 (T_W01_S00: C3_R0, C3_R1, C3_R2, C2_R1)",
+      "completed_at_utc": "2026-12-04T08:07:00Z",
+      "size_before_mb": 453.95,
+      "size_after_mb": 466.77,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "microblocks_total": 28
+      },
+      "files": [
+        "assets/microblocks/M_W01_S00_*.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "694a19d",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "3.4",
+      "phase": "PHASE_3_HCMC_MICROBLOCKS_EXPANSION",
+      "title": "Mở rộng 4 tiểu ô LOD3 PBR tại Quận 4 / Bến Nhà Rồng (T_E00_S01: C2_R0, C3_R1, C3_R2, C3_R3) + nâng backlog HTTP server QA lên 128",
+      "completed_at_utc": "2026-12-04T08:12:00Z",
+      "size_before_mb": 466.77,
+      "size_after_mb": 479.42,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "microblocks_total": 32
+      },
+      "files": [
+        "scripts/qa_visual_suite.py",
+        "scripts/capture_single_view.py",
+        "assets/microblocks/M_E00_S01_*.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "17090a4",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "3.5",
+      "phase": "PHASE_3_HCMC_MICROBLOCKS_EXPANSION",
+      "title": "Mở rộng 4 tiểu ô LOD3 PBR tại Quận 5 / Chợ Lớn (T_W01_S01: C3_R0, C2_R0, C1_R3, C0_R3) + tối ưu ngưỡng ultra_dense > 780 nhà & sync drive_state",
+      "completed_at_utc": "2026-12-04T09:16:00Z",
+      "size_before_mb": 479.42,
+      "size_after_mb": 491.91,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "microblocks_total": 36
+      },
+      "files": [
+        "scripts/build_lod3_microblock.py",
+        "scripts/drive_state.json",
+        "assets/microblocks/M_W01_S01_*.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "198555f",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "3.6",
+      "phase": "PHASE_3_HCMC_MICROBLOCKS_EXPANSION",
+      "title": "Mở rộng 4 tiểu ô LOD3 PBR tại Phú Mỹ Hưng Q7 (T_E00_S03: C3_R0, C3_R1, C2_R0, C1_R2) đạt mốc 40 microblocks",
+      "completed_at_utc": "2026-12-04T09:19:30Z",
+      "size_before_mb": 491.91,
+      "size_after_mb": 503.3,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "microblocks_total": 40
+      },
+      "files": [
+        "scripts/drive_state.json",
+        "assets/microblocks/M_E00_S03_*.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "49168bc",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "3.7",
+      "phase": "PHASE_3_HCMC_MICROBLOCKS_EXPANSION",
+      "title": "Phủ kín mặt tiền sông & trung tâm Thủ Thiêm (T_E01_S00 Đợt 2: C0_R1, C0_R2, C1_R2, C3_R1 — đạt 44 microblocks)",
+      "completed_at_utc": "2026-12-04T09:28:30Z",
+      "size_before_mb": 503.3,
+      "size_after_mb": 515.82,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "microblocks_total": 44
+      },
+      "files": [
+        "scripts/drive_state.json",
+        "assets/microblocks/M_E01_S00_*.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "c8d617b",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "3.8",
+      "phase": "PHASE_3_HCMC_MICROBLOCKS_EXPANSION",
+      "title": "Khép kín hành lang ven sông Bình Thạnh – Bến Nhà Rồng Quận 4 (M_E01_N01_C0_R0, C1_R0 & M_E00_S01_C2_R1, C3_R0 — đạt mốc 48 microblocks)",
+      "completed_at_utc": "2026-12-04T09:31:00Z",
+      "size_before_mb": 515.82,
+      "size_after_mb": 528.46,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "microblocks_total": 48
+      },
+      "files": [
+        "scripts/drive_state.json",
+        "assets/microblocks/M_E01_N01_*.glb",
+        "assets/microblocks/M_E00_S01_*.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "32a8302",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "3.9",
+      "phase": "PHASE_3_CITYWIDE_LOD3_EXPANSION",
+      "title": "Điều phối khẩn cấp 10 nhóm subagent song song (G01-G10) dựng & nén Draco 80 tiểu ô LOD3 PBR mới (nâng 48 -> 128 microblocks = 32.0 km2) + tối ưu bộ nạp động maxActiveMicroblocks=40 trong hcmc_viewer.js",
+      "completed_at_utc": "2026-12-04T10:06:01Z",
+      "size_before_mb": 528.46,
+      "size_after_mb": 767.84,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "microblocks_total": 128,
+        "coverage_area_km2": 32.0,
+        "max_active_microblocks_desktop": 40,
+        "max_active_microblocks_mobile": 18,
+        "webgl_tris_range": "10.38M-15.94M"
+      },
+      "files": [
+        "js/hcmc_viewer.js",
+        "scripts/worker_group_pipeline.py",
+        "scripts/drive_state.json",
+        "assets/microblocks/*.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "b4d2af5",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "3.10",
+      "phase": "PHASE_3_CITYWIDE_LOD3_EXPANSION",
+      "title": "Xóa bẫy bộ nhớ đệm (?v=20261204b) cho HTML/CSS/JS/GLB/JSON, ưu tiên băng thông tải 3D Internet trước ảnh vệ tinh vùng xa, bổ sung bộ đếm 128 tiểu ô LOD3 & 9 khu đô thị bay nhanh trên giao diện, đồng bộ 100% Cloud ID Google Drive",
+      "completed_at_utc": "2026-12-04T13:12:51Z",
+      "size_before_mb": 767.84,
+      "size_after_mb": 767.84,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "microblocks_total": 128,
+        "drive_local_ids_remaining": 0,
+        "webgl_qa_elapsed_s": 33.2
+      },
+      "files": [
+        "index.html",
+        "css/style.css",
+        "js/hcmc_viewer.js",
+        "scripts/drive_state.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "c4e67a9",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "3.11",
+      "phase": "PHASE_3_CITYWIDE_LOD3_EXPANSION",
+      "title": "Điều phối gấp đôi 20 nhóm subagent song song (G01–G20) dựng & nén Draco trọn vẹn 213 tiểu ô mới (nâng 128 -> 341 tiểu ô LOD3 PBR, phủ kín 100% 25/25 ô Vành đai 1 = 85.25 km²); thu gọn lưới TERRAIN dùng chung đỉnh & texture phụ 128px; nâng cấp giao diện ?v=20261204c với 15 khu bay nhanh",
+      "completed_at_utc": "2026-12-04T13:36:01Z",
+      "size_before_mb": 767.85,
+      "size_after_mb": 966.91,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "microblocks_total": 341,
+        "coverage_area_km2": 85.25,
+        "ring1_tiles_lod3_covered": "25/25 (100%)",
+        "new_microblocks_added": 213,
+        "new_triangles_added": 7943640,
+        "webgl_qa_elapsed_s": 33.0
+      },
+      "files": [
+        "index.html",
+        "js/hcmc_viewer.js",
+        "scripts/build_lod3_microblock.py",
+        "scripts/worker_group_pipeline.py",
+        "scripts/compact_existing_microblocks.py",
+        "scripts/drive_state.json",
+        "assets/microblocks/*.glb",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "237320a",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "3.12",
+      "phase": "PHASE_4_CITYWIDE_MULTIMODAL_TRAFFIC",
+      "title": "Điều phối 20 nhóm subagent song song (G01–G20) dựng chi tiết giao thông đa phương thức toàn TP.HCM (143/143 ô = 572 km²) và hợp nhất sạch lên nền Studio v7.0 (12bae04): vạch kẻ, ngựa vằn, dải phân cách, cầu vượt, cầu cạn Metro Số 1 dài 16.55 km, 11.134 cột đèn đường, 2.513 trụ đèn tín hiệu 3 màu, 195 hành lang đại lộ & 18 mẫu phương tiện 3D thật (xe máy, VinBus, 2 tầng, taxi, Metro 3 toa, tàu sông, Airbus A321) + nhựa đường PBR + ?v=20261207a",
+      "completed_at_utc": "2026-12-07T03:25:00Z",
+      "size_before_mb": 966.91,
+      "size_after_mb": 978.93,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "traffic_tiles_total": 143,
+        "streetlights_total": 11134,
+        "traffic_signals_total": 2513,
+        "corridors_roads": 195,
+        "metro_viaduct_length_m": 16553.2,
+        "river_lanes": 10,
+        "airport_lanes": 2,
+        "traffic_glbs_size_mb": 10.95,
+        "webgl_qa_elapsed_s": 29.0,
+        "studio_base_commit": "12bae04",
+        "cache_ver": "20261207a"
+      },
+      "files": [
+        "index.html",
+        "js/pbr_studio_engine.js",
+        "js/hcmc_viewer.js",
+        "api/world-index.json",
+        "assets/archetypes/saigon_traffic_prototypes.glb",
+        "assets/pbr/road_asphalt_*.jpg",
+        "assets/gis/city_life_corridors.json",
+        "assets/traffic/TF_*.glb",
+        "assets/traffic/traffic_props_instances.bin",
+        "scripts/build_traffic_kit_and_pbr.py",
+        "scripts/build_tile_traffic_detail.py",
+        "scripts/worker_traffic_pipeline.py",
+        "scripts/merge_traffic_network.py",
+        "scripts/draco_compress_worker.mjs",
+        "scripts/sync_from_drive.py",
+        "scripts/qa_visual_suite.py",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "cycle-3.12-studio-v7-traffic-all143",
+      "push_status": "pushed_origin_main"
+    },
+    {
+      "cycle_id": "3.13",
+      "phase": "PHASE_5_AAA_GRAPHICS_GEOMETRY_FIX_AND_UX",
+      "title": "Sửa dứt điểm lỗi cắt đôi khối công trình (Rex Hotel & Landmarks) bằng 2D Spatial Hash Union-Find và lỗi đứt khúc kênh rạch Thủ Thiêm/nội đô bằng mặt nạ khoét địa hình 384×384; nâng cấp shader mặt nước Linear HDR hết chấm bi đêm, Dynamic Shadow Frustum Tightening, Contact AO & đèn đường đêm; tối ưu thao tác B/N/G/Z/C/K, Đo 3D, Zoom-to-Cursor, xoay 2 ngón Mobile & thẻ Inspect nhấp đơn (?v=20261208a)",
+      "completed_at_utc": "2026-12-08T14:24:00Z",
+      "size_before_mb": 978.93,
+      "size_after_mb": 978.98,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "s_keeps_panel_collapsed": true,
+        "b_toggles_panel": true,
+        "n_align_north_transform": "rotate(0deg)",
+        "g_toggle_2d_3d": true,
+        "k_measure_ok": true,
+        "single_click_inspect_ok": true,
+        "cache_ver": "20261208a"
+      },
+      "files": [
+        "index.html",
+        "css/style.css",
+        "js/pbr_studio_engine.js",
+        "js/hcmc_viewer.js",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "pending_push_3.13",
+      "push_status": "ready_to_push"
+    },
+    {
+      "cycle_id": "3.14",
+      "phase": "PHASE_6_TRUE_BRIDGES_AND_APPROACH_RAMPS",
+      "title": "Dựng chính xác hệ thống 12 cầu biểu tượng (Ba Son, Phú Mỹ, Thủ Thiêm 1, Sài Gòn 1–2, Calmette, Ông Lãnh, Khánh Hội, Móng, Chữ Y, Kênh Tẻ, Nguyễn Văn Cừ, Ánh Sao) và toàn bộ 143 ô cầu nội đô cùng đầy đủ nhánh dẫn lên xuống tiếp cận chuẩn GIS với độ dốc <= 6.8% nối khít elev_road (td_err=0.0000m), nén Draco 12 cầu còn 4.28 MB; đồng bộ xử lý đường trong các khối tiểu khu (lọc vách đứng & cắt đường cũ chìm trên mặt sông), làm dịu sóng phản chiếu mặt nước & ánh đèn đường ban đêm (?v=20261209a)",
+      "completed_at_utc": "2026-12-09T01:42:00Z",
+      "size_before_mb": 978.98,
+      "size_after_mb": 963.85,
+      "saved_mb": 15.13,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "hero_bridges_rebuilt": 12,
+        "traffic_tiles_rebuilt": 143,
+        "max_td_err_m": 0.0,
+        "cache_ver": "20261209a"
+      },
+      "files": [
+        "index.html",
+        "js/pbr_studio_engine.js",
+        "js/hcmc_viewer.js",
+        "api/world-index.json",
+        "state/contracts/LANDMARKS_MASTER_REGISTRY.json",
+        "state/LOCAL_UPGRADE_LOG.json",
+        "scripts/build_global_bridge_graph.py",
+        "scripts/build_hero_bridges_gis.py",
+        "scripts/build_tile_traffic_detail.py",
+        "scripts/merge_traffic_network.py",
+        "assets/landmarks/cau_*.glb",
+        "assets/traffic/TF_*.glb",
+        "assets/traffic/traffic_props_instances.bin",
+        "assets/gis/city_life_corridors.json"
+      ],
+      "commit_hash": "e2b28f0aa683cb50055926ca76abe911d4b16ac9",
+      "push_status": "pushed_to_main"
+    },
+    {
+      "cycle_id": "3.15",
+      "phase": "PHASE_7_LANDMARK_ALIGNMENT_AND_TRAFFIC_PRECISION",
+      "title": "Chuẩn hóa chính xác vị trí, góc xoay và OBB cutout cho 122 công trình lớn (gỡ trùng lắp nhà ga Tân Sơn Nhất, cắt ranh cụm Vạn Phúc City & Suối Tiên Depot), đại tu hệ thống giao thông 143 ô (nhận diện đường đôi một chiều, chống va chạm 4 lớp trụ đèn/tín hiệu, khử sạch 100% khúc quay đầu U-turn và sụt cao độ, khớp đường băng AIP Tân Sơn Nhất), thêm góc nghiêng pitch và khôi phục vật liệu PBR mặt đường không sọc Z-fighting (?v=20261209b)",
+      "completed_at_utc": "2026-12-09T02:59:21Z",
+      "size_before_mb": 963.85,
+      "size_after_mb": 961.67,
+      "saved_mb": 2.18,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "http_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "landmarks_aligned": 122,
+        "pairwise_landmark_overlaps": 0,
+        "traffic_tiles_rebuilt": 143,
+        "traffic_props_count": 13503,
+        "low_props_count": 0,
+        "corridor_u_turns": 0,
+        "corridor_jumps_over_200m": 0,
+        "corridor_y_dips": 0,
+        "cache_ver": "20261209b"
+      },
+      "files": [
+        "index.html",
+        "js/pbr_studio_engine.js",
+        "js/hcmc_viewer.js",
+        "api/world-index.json",
+        "state/LOCAL_UPGRADE_LOG.json",
+        "state/contracts/LANDMARKS_MASTER_REGISTRY.json",
+        "scripts/align_landmarks_true_gis.py",
+        "scripts/build_tile_traffic_detail.py",
+        "scripts/merge_traffic_network.py",
+        "assets/landmarks/vanphuc_binhloi_cluster.glb",
+        "assets/landmarks/suoitien_metro_depot.glb",
+        "assets/traffic/TF_*.glb",
+        "assets/traffic/traffic_props_instances.bin",
+        "assets/gis/city_life_corridors.json"
+      ],
+      "commit_hash": "e71a2f1162b4e3489ccaba8958a00dd34c21707e",
+      "push_status": "pushed_to_main"
+    },
+    {
+      "cycle_id": "3.16",
+      "phase": "PHASE_8_ULTRA_HD_SATELLITE_AND_HERO_PBR",
+      "title": "Tăng tối đa độ phân giải ảnh vệ tinh trực tiếp 4K/2K không phình kho (hệ tầng tháp Esri World Imagery 4K mặc định + tùy chọn Google 4K với chuẩn UTM 48N < 0.055 m: tối đa 2 ô 4096px @ z=18, 8 ô 2048px @ z=17, 4 tiểu khu 2048px @ z=19) và áp bộ 10 vật liệu PBR thực tế 1024px (albedo/normal/roughness, anti-checkerboard FFT) cho 12 cầu biểu tượng + 122 công trình nổi bật + sân bay Tân Sơn Nhất (bỏ trắng lóa & z-fighting đường băng) (?v=20261209c)",
+      "completed_at_utc": "2026-12-09T04:31:34Z",
+      "size_before_mb": 961.67,
+      "size_after_mb": 965.43,
+      "saved_mb": -3.76,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "local_http_errors": 0,
+        "ext_sat_errors_count": 0,
+        "pbr_fft_audit": "PASS",
+        "hero_pbr_files": 31,
+        "hero_pbr_mb": 3.68,
+        "hero_fft_max_snr": 3.07,
+        "qa_views_captured": 14,
+        "ux_all_ok": true,
+        "cache_ver": "20261209c"
+      },
+      "files": [
+        "index.html",
+        "js/pbr_studio_engine.js",
+        "js/hcmc_viewer.js",
+        "state/LOCAL_UPGRADE_LOG.json",
+        "scripts/generate_hero_pbr_materials.py",
+        "assets/pbr/hero_*.jpg"
+      ],
+      "commit_hash": "1de01207e9e83f0c22dd26188a70c921108887ed",
+      "push_status": "pushed_to_main"
+    },
+    {
+      "cycle_id": "3.17",
+      "phase": "PHASE_4_SYNC_DRACO_AND_WEBGL_SMOOTHNESS",
+      "title": "Đồng bộ đầy đủ tài sản Phase 4 từ Google Drive (strip hậu tố _p4_*, chống scale đúp _p4_v2_aligned, bảo vệ bản cắt Phase 7 & 12 cầu GIS Phase 6), nén Draco 174 GLB mới giữ tổng dung lượng 968.96 MB < 980 MB; tối ưu mượt WebGL (Frame-Budgeted Commit Queue 1 item/frame, Static Matrix Freeze, Interaction-Aware Adaptive DPR 0.72 + Shadow Freeze + settle ~180ms về 1.0, Adaptive LOD Culling theo EMA FPS, giới hạn VRAM texture địa danh và nhận diện software GPU); nâng cấp Fresnel/phản xạ đêm mặt nước sông Sài Gòn, 12 cầu biểu tượng và cân sáng nắng TP.HCM (?v=20261212a)",
+      "completed_at_utc": "2026-12-12T18:32:00Z",
+      "size_before_mb": 965.43,
+      "size_after_mb": 968.96,
+      "saved_mb": -3.53,
+      "qa_metrics": {
+        "overall_ok": true,
+        "console_errors": 0,
+        "page_errors": 0,
+        "http_errors": 0,
+        "shader_errors": 0,
+        "missing_urls": 0,
+        "pbr_fft_audit": "PASS",
+        "tiles_count": 143,
+        "landmarks_count": 122,
+        "microblocks_count": 341,
+        "draco_compressed_new_glbs": 174,
+        "max_file_mb": 3.94,
+        "cache_ver": "20261212a",
+        "bench_baseline_static_fps": 0.36,
+        "bench_baseline_orbit_fps": 0.16,
+        "bench_after_static_fps": 0.13,
+        "bench_after_steady_static_fps": 3.08,
+        "bench_after_orbit_fps": 0.13,
+        "bench_after_settle_dpr": 1.0
+      },
+      "files": [
+        "index.html",
+        "js/hcmc_viewer.js",
+        "js/pbr_studio_engine.js",
+        "scripts/sync_from_drive.py",
+        "scripts/drive_state.json",
+        "state/contracts/LANDMARKS_MASTER_REGISTRY.json",
+        "state/p4_manifests/*.json",
+        "state/LOCAL_UPGRADE_LOG.json",
+        "api/world-index.json",
+        "assets/landmarks/*.glb",
+        "assets/microblocks/*.glb"
+      ],
+      "commit_hash": "0787e66f7683b1415b381d5126e5573f77d221e7",
+      "push_status": "pushed_to_main"
+    },
+    {
+      "cycle_id": "3.18",
+      "phase": "PHASE_9_P4_V2_DATA_GEOM_GRAPHICS_UI_375PX",
+      "title": "Gộp sạch dữ liệu Phase 4 v2 (120 tiểu khu LOD3 + 110 công trình phi-cầu, giữ nguyên 12 cầu chuẩn 3.14 & góc xoay 0787e66), sửa 64 tuyến TF_*.glb & 30 đoạn đường lọt sông, nâng cấp shader mặt nước đêm/ngày hcmc-saigon-water-v5 + đường đêm v4 + khử mây Tân Sơn Nhất 64x64 + vá khe nước x=1000/bờ Thủ Thiêm/gai Q4, và hoàn thiện UI/UX Mobile 375px + Inspect GPS (?v=20261215a)",
+      "completed_at_utc": "2026-12-15T16:00:52Z",
+      "size_before_mb": 968.96,
+      "size_after_mb": 884.59,
+      "saved_mb": 84.37,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "local_http_errors": 0,
+        "ext_sat_errors_count": 0,
+        "cau_bridges_untouched": true,
+        "pbr_fft_audit": "PASS",
+        "hero_pbr_files": 31,
+        "hero_fft_max_snr": 3.07,
+        "qa_views_captured": 14,
+        "qa_ui_captured": 4,
+        "ux_tests": {
+          "s_keeps_panel_collapsed": true,
+          "b_toggles_panel": true,
+          "n_align_north_transform": "rotate(0deg)",
+          "g_toggle_2d_3d": true,
+          "g_toggle_labels": [
+            "2D",
+            "3D"
+          ],
+          "k_measure_ok": true,
+          "measure_text": "Ngang: 138.9 m · Chênh cao ΔH: -85.2 m · Dài 3D: 163.0 m",
+          "single_click_inspect_ok": true,
+          "inspect_sample": "LM Khách sạn Rex Sài Gòn | 10.7751°N, 106.7012°E · Cao độ 7.7 m",
+          "inspect_copy_gps_ok": true,
+          "sat_live_status_text": "\n            \n            4K: 4 ô · 2K: 8 ô · Nguồn: Esri 4K\n          ",
+          "sat_provider_switch_ok": true,
+          "mobile_375_ok": true,
+          "mobile_metrics": {
+            "docW": 375,
+            "winW": 375,
+            "overflowX": false,
+            "dockSingleRow": true,
+            "searchFs": 16,
+            "selFs": 16,
+            "placesFs": 16,
+            "overflowXOpen": false
+          }
+        },
+        "cache_ver": "20261215a"
+      },
+      "files": [
+        "assets/microblocks/*.glb (120 P4)",
+        "assets/landmarks/*.glb (110 phi-cau)",
+        "assets/traffic/TF_*.glb (64)",
+        "assets/gis/city_life_corridors.json",
+        "index.html",
+        "css/style.css",
+        "js/pbr_studio_engine.js",
+        "js/hcmc_viewer.js",
+        "api/world-index.json",
+        "scripts/sync_p4_drive_curated.py",
+        "scripts/audit_and_fix_3d_geom_317.py",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "1b6e9747d5bac6a812eb3e720796a9583d59bf9d",
+      "push_status": "pushed_to_main"
+    },
+    {
+      "cycle_id": "3.19",
+      "phase": "PHASE_10_VISUAL_TRANSFORMATION_SKY_WATER_FACADE_UI_REDESIGN",
+      "title": "Nâng cấp đột phá vòm trời quang học & mây phối cảnh 3D + mặt nước FBM phi tuần hoàn hết sọc chéo (hcmc-saigon-water-v6) + tán cây 4 sắc xanh nhiệt đới (lọc sạch hoa cam atlas) + phủ vật liệu cụm chung cư Thủ Thiêm/TSN/8 landmark notex + vá cạnh bờ Thủ Thiêm + giao diện Floating Glass v3.19 & góc mở đầu điện ảnh 09:30 (?v=20261215b)",
+      "completed_at_utc": "2026-12-15T16:48:25Z",
+      "size_before_mb": 884.59,
+      "size_after_mb": 884.59,
+      "saved_mb": 0.0,
+      "qa_metrics": {
+        "overall_ok": true,
+        "page_errors": 0,
+        "console_errors": 0,
+        "local_http_errors": 0,
+        "ext_sat_errors_count": 0,
+        "cau_bridges_untouched": true,
+        "pbr_fft_audit": "PASS",
+        "hero_pbr_files": 31,
+        "hero_fft_max_snr": 3.07,
+        "qa_views_captured": 14,
+        "qa_ui_captured": 5,
+        "ux_tests": {
+          "s_keeps_panel_collapsed": true,
+          "b_toggles_panel": true,
+          "n_align_north_transform": "rotate(0deg)",
+          "g_toggle_2d_3d": true,
+          "g_toggle_labels": [
+            "2D",
+            "3D"
+          ],
+          "k_measure_ok": true,
+          "measure_text": "Ngang: 143.6 m · Chênh cao ΔH: -86.4 m · Dài 3D: 167.6 m",
+          "single_click_inspect_ok": true,
+          "inspect_sample": "Saigon Centre (Takashimaya) | 10.7735°N, 106.7012°E · Cao độ 92.3 m",
+          "inspect_copy_gps_ok": true,
+          "sat_live_status_text": "\n            \n            4K: 4 ô · 2K: 8 ô · Nguồn: Esri 4K\n          ",
+          "sat_provider_switch_ok": true,
+          "mobile_375_ok": true,
+          "mobile_metrics": {
+            "docW": 375,
+            "winW": 375,
+            "overflowX": false,
+            "dockSingleRow": true,
+            "searchFs": 16,
+            "selFs": 16,
+            "placesFs": 16,
+            "overflowXOpen": false
+          }
+        },
+        "cache_ver": "20261215b"
+      },
+      "files": [
+        "index.html",
+        "css/style.css",
+        "js/pbr_studio_engine.js",
+        "js/hcmc_viewer.js",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ],
+      "commit_hash": "pending_push_3.19",
+      "push_status": "ready_to_push"
+    }
+  ],
+  "skipped_with_reason": [
+    {
+      "block_id": "M_E00_S03_C0_R3",
+      "buildings_count": 5,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E00_S03_C1_R0",
+      "buildings_count": 13,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E01_S00_C1_R1",
+      "buildings_count": 3,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E01_S00_C1_R3",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E01_S00_C2_R0",
+      "buildings_count": 9,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E01_S00_C2_R2",
+      "buildings_count": 8,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E01_S00_C2_R3",
+      "buildings_count": 2,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E01_S00_C3_R2",
+      "buildings_count": 10,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E01_S01_C0_R0",
+      "buildings_count": 11,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E01_S01_C1_R1",
+      "buildings_count": 1,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E01_S01_C2_R1",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E01_S01_C3_R1",
+      "buildings_count": 7,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E01_S03_C1_R3",
+      "buildings_count": 1,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E01_S03_C2_R3",
+      "buildings_count": 1,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E01_S03_C3_R3",
+      "buildings_count": 17,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E02_S00_C0_R2",
+      "buildings_count": 17,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E02_S00_C1_R2",
+      "buildings_count": 15,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E02_S00_C1_R3",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E02_S00_C2_R2",
+      "buildings_count": 2,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E02_S00_C3_R2",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E02_S01_C0_R0",
+      "buildings_count": 8,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E02_S01_C0_R1",
+      "buildings_count": 9,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E02_S01_C1_R0",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E02_S01_C1_R1",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E02_S02_C3_R3",
+      "buildings_count": 9,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S00_C0_R3",
+      "buildings_count": 2,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S01_C0_R3",
+      "buildings_count": 3,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S01_C1_R0",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S01_C1_R1",
+      "buildings_count": 4,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S01_C3_R2",
+      "buildings_count": 1,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S01_C3_R3",
+      "buildings_count": 9,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C0_R0",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C0_R1",
+      "buildings_count": 8,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C0_R2",
+      "buildings_count": 2,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C0_R3",
+      "buildings_count": 7,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C1_R0",
+      "buildings_count": 10,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C1_R2",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C1_R3",
+      "buildings_count": 1,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C2_R0",
+      "buildings_count": 5,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C2_R1",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C2_R2",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C2_R3",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C3_R0",
+      "buildings_count": 8,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C3_R1",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C3_R2",
+      "buildings_count": 1,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S02_C3_R3",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S03_C0_R3",
+      "buildings_count": 9,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S03_C1_R0",
+      "buildings_count": 3,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S03_C1_R1",
+      "buildings_count": 1,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S03_C1_R2",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S03_C1_R3",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S03_C2_R0",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S03_C2_R1",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S03_C2_R2",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S03_C2_R3",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S03_C3_R0",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S03_C3_R1",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_E03_S03_C3_R2",
+      "buildings_count": 0,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    },
+    {
+      "block_id": "M_W01_S03_C0_R3",
+      "buildings_count": 1,
+      "reason": "Tiểu ô thuần mặt nước sông Sài Gòn / kênh rạch / cảng nước hoặc lâm viên (< 18 công trình), giữ nguyên mặt nước liên tục và cảnh quan tự nhiên từ ô cha 2x2 km."
+    }
+  ],
+  "release_packaged": {
+    "packaged_at_utc": "2026-12-04T13:36:01Z",
+    "package_dir": "D:\\MAA\\HCMC_3D_DIGITAL_TWIN\\OUTPUT\\01_SAN_PHAM_TRUC_QUAN\\GOI_SAN_PHAM_HCMC_3D_DIGITAL_TWIN",
+    "total_cycles_completed": 33,
+    "microblocks_count": 341,
+    "landmarks_count": 122,
+    "tiles_count": 143,
+    "publish_size_mb": 884.59,
+    "qa_overall_ok": true
+  }
+}
