@@ -1305,7 +1305,7 @@ input[type="range"]::-moz-range-thumb {
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
-  min-width: 176px;
+  min-width: 152px;
 }
 #hud-hint-primary {
   white-space: nowrap;
@@ -1458,6 +1458,12 @@ input[type="range"]::-moz-range-thumb {
   }
 }
 
+@media (max-width: 1500px) {
+  .quick-dock { padding: 0 8px; gap: 6px; }
+  .dock-mood-btn, .dock-jump-btn { padding: 0 8px; }
+  .dock-jump-btn:nth-child(n+5) { display: none; }
+}
+
 @media (max-width: 1320px) {
   .dock-jump-btn:nth-child(n+4) { display: none; }
 }
@@ -1570,7 +1576,10 @@ input[type="range"]::-moz-range-thumb {
   .stream-progress-wrap {
     top: calc(58px + var(--safe-top));
     font-size: 10.5px;
-    padding: 5px 11px;
+    padding: 5px 12px;
+    white-space: nowrap;
+    max-width: calc(100vw - 24px);
+    text-overflow: ellipsis;
   }
 
   .quick-dock {

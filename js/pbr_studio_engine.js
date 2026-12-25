@@ -751,9 +751,10 @@
           vec3 halfV = normalize(sunDirN + viewDirW);
           float ndh = max(dot(waveN, halfV), 0.0);
           float sunCore = pow(ndh, 190.0);
-          float sunHalo = pow(ndh, 28.0);
+          float sunHalo = pow(ndh, 26.0);
           float sunVis = dayW * (1.0 - uWaterNightFactor * 0.85);
-          gl_FragColor.rgb += vec3(1.0, 0.94, 0.80) * (sunCore * 0.90 + sunHalo * 0.14) * sunVis;
+          vec3 sunSpecTint = mix(vec3(1.0, 0.56, 0.22), vec3(1.0, 0.95, 0.84), smoothstep(0.14, 0.52, sunDirN.y));
+          gl_FragColor.rgb += sunSpecTint * (sunCore * 0.96 + sunHalo * 0.17) * sunVis;
 
           if (uWaterNightFactor > 0.08) {
             float nightStr = smoothstep(0.08, 0.45, uWaterNightFactor);

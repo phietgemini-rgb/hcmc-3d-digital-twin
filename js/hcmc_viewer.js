@@ -1458,10 +1458,13 @@
           return;
         }
         tex.encoding = THREE.sRGBEncoding;
-        tex.anisotropy = Math.min(16, renderer.capabilities.getMaxAnisotropy ? renderer.capabilities.getMaxAnisotropy() : 8);
+        tex.wrapS = THREE.ClampToEdgeWrapping;
+        tex.wrapT = THREE.ClampToEdgeWrapping;
+        const maxAniso = renderer.capabilities.getMaxAnisotropy ? renderer.capabilities.getMaxAnisotropy() : 8;
+        tex.anisotropy = Math.min(deviceProfile.isMobile ? 4 : 16, maxAniso);
         const plane = new THREE.Mesh(
-          new THREE.PlaneGeometry(tsize, tsize),
-          new THREE.MeshBasicMaterial({ map: tex, transparent: true, opacity: 0.92, depthWrite: false })
+          new THREE.PlaneGeometry(tsize + 4.0, tsize + 4.0),
+          new THREE.MeshBasicMaterial({ map: tex, transparent: false, depthWrite: false })
         );
         plane.name = 'sat_' + tile.tile_id;
         plane.rotation.x = -Math.PI / 2;
