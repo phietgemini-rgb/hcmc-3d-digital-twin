@@ -2716,9 +2716,25 @@
         visible: false,
         lastX: -9999,
         lastY: -9999,
+        boxW: 0,
+        boxH: 0,
       };
     });
     lastLabelCamKey = '';
+  }
+
+  function measureLabelBox(item) {
+    if (item.boxW > 0 && item.boxH > 0) return;
+    const w = item.el.offsetWidth;
+    const h = item.el.offsetHeight;
+    if (w > 0 && h > 0) {
+      item.boxW = w;
+      item.boxH = h;
+      return;
+    }
+    const charW = deviceProfile.isMobile ? 6.8 : 7.4;
+    item.boxW = Math.min(240, Math.max(72, item.el.textContent.length * charW + 24));
+    item.boxH = deviceProfile.isMobile ? 24 : 26;
   }
 
   function updateLabelsProjection(force, isInteracting) {
@@ -2742,13 +2758,14 @@
     const maxDist = deviceProfile.isMobile ? 6200 : 9000;
     const maxDistHeroSq = (maxDist * 1.45) * (maxDist * 1.45);
     const maxDistStdSq = (maxDist * 0.62) * (maxDist * 0.62);
-    const maxVisible = deviceProfile.isMobile ? 5 : 10;
-    const marginX = deviceProfile.isMobile ? 76 : 92;
-    const leftLimit = marginX;
-    const rightLimit = panelOpen ? (w - 344 - marginX * 0.6) : (w - marginX);
+    const maxVisible = deviceProfile.isMobile ? 5 : 9;
+    const safeEdgeX = deviceProfile.isMobile ? 10 : 14;
+    const rightEdge = panelOpen ? (w - 344 - safeEdgeX) : (w - safeEdgeX);
     const streamActive = streamProgressWrap && !streamProgressWrap.hidden;
-    const topLimit = deviceProfile.isMobile ? (streamActive ? 102 : 84) : (streamActive ? 114 : 94);
-    const bottomLimit = deviceProfile.isMobile ? (h - 98) : (h - 76);
+    const topLimit = deviceProfile.isMobile ? (streamActive ? 108 : 88) : (streamActive ? 114 : 94);
+    const bottomLimit = deviceProfile.isMobile ? (h - 104) : (h - 82);
+    const gapX = deviceProfile.isMobile ? 12 : 16;
+    const gapY = deviceProfile.isMobile ? 12 : 14;
 
     for (let i = 0; i < labelItems.length; i++) {
       const item = labelItems[i];
@@ -2772,16 +2789,23 @@
       const sx = (projVec.x * 0.5 + 0.5) * w;
       const sy = (-projVec.y * 0.5 + 0.5) * h;
 
-      if (sy < topLimit || sy > bottomLimit || sx < leftLimit || sx > rightLimit) {
+      measureLabelBox(item);
+      const hw = item.boxW * 0.5;
+      const bh = item.boxH;
+      const x1 = sx - hw;
+      const x2 = sx + hw;
+      const y1 = sy - bh;
+      const y2 = sy + 6; // include pointer dot below pill
+
+      if (y1 < topLimit || y2 > bottomLimit || x1 < safeEdgeX || x2 > rightEdge) {
         hideLabelItem(item);
         continue;
       }
 
       let overlaps = false;
-      const padX = deviceProfile.isMobile ? 142 : 178;
-      const padY = 34;
       for (let j = 0; j < placedBoxes.length; j++) {
-        if (Math.abs(sx - placedBoxes[j].x) < padX && Math.abs(sy - placedBoxes[j].y) < padY) {
+        const b = placedBoxes[j];
+        if (x1 < b.x2 + gapX && x2 + gapX > b.x1 && y1 < b.y2 + gapY && y2 + gapY > b.y1) {
           overlaps = true;
           break;
         }
@@ -2791,7 +2815,7 @@
         continue;
       }
 
-      placedBoxes.push({ x: sx, y: sy });
+      placedBoxes.push({ x1, x2, y1, y2 });
       if (Math.abs(sx - item.lastX) >= 0.5 || Math.abs(sy - item.lastY) >= 0.5 || !item.visible) {
         item.lastX = sx;
         item.lastY = sy;
