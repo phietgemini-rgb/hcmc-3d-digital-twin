@@ -1017,10 +1017,11 @@
   },
   "assets/landmarks/dh_su_pham_tphcm.glb": {
     "id": "1lcwQAgQ5G91ITUOUdrPx2Ae6jjVB3Mn2",
-    "modifiedTime": "2026-12-13T05:45:03Z",
-    "size": "684880",
+    "modifiedTime": "2026-12-21T02:49:44Z",
+    "size": "317992",
     "draco_optimized": true,
-    "p4_source": "dh_su_pham_tphcm_p4_v2_aligned.glb"
+    "p4_source": "dh_su_pham_tphcm_p4_v4_clear1to1_p4_fixed.glb",
+    "max_tex_dim": 512
   },
   "assets/landmarks/diamond_plaza.glb": {
     "id": "18TTWdl9WoSMU4-0Ba2_sckLF2OJXfOoB",
@@ -1297,10 +1298,11 @@
   },
   "assets/landmarks/president_place_q1.glb": {
     "id": "1VvDOk_Vcbq-KI7m57Y6gmzFHJW4PNB2R",
-    "modifiedTime": "2026-12-12T21:04:30Z",
-    "size": "1641512",
+    "modifiedTime": "2026-12-21T02:49:43Z",
+    "size": "290508",
     "draco_optimized": true,
-    "p4_source": "president_place_q1_p4_v2_aligned.glb"
+    "p4_source": "president_place_q1_p4_v4_clear1to1_p4_fixed.glb",
+    "max_tex_dim": 512
   },
   "assets/landmarks/quang_truong_trung_tam_thuthiem.glb": {
     "id": "1i3HDd6D6FaHJ8xmv1uRYiqICDrP6Rx09",

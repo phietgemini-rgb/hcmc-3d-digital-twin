@@ -3,8 +3,8 @@
   "repo_url": "https://github.com/phietgemini-rgb/hcmc-3d-digital-twin.git",
   "live_url": "https://phietgemini-rgb.github.io/hcmc-3d-digital-twin/",
   "size_budget_hard_limit_mb": 995.0,
-  "last_updated_utc": "2026-12-15T16:48:25Z",
-  "current_publish_size_mb": 884.59,
+  "last_updated_utc": "2026-12-26T09:13:04Z",
+  "current_publish_size_mb": 870.69,
   "in_progress": null,
   "completed": [
     {
@@ -1071,6 +1071,40 @@
       ],
       "commit_hash": "pending_push_3.19",
       "push_status": "ready_to_push"
+    },
+    {
+      "cycle_id": "3.21",
+      "phase": "V321_HERO_SYNC_GRAPHICS_TOUR",
+      "title": "Vá draco_compress_worker (TEX_COORD), đồng bộ 2 Hero P4 mới (512px+Draco), nâng cấp Hoàng hôn Thủ Thiêm/Đêm Sài Gòn FBM v6 & Quick Landmarks Tour responsive",
+      "completed_at_utc": "2026-12-26T09:13:04Z",
+      "size_after_mb": 870.69,
+      "qa_metrics": {
+        "landmarks_glb_total": 123,
+        "landmarks_world_index": 122,
+        "landmarks_draco_ok": "123/123",
+        "microblocks_draco_ok": "341/341",
+        "nan_inf": 0,
+        "floating_landmarks": 0,
+        "flat_ground_zfight": 0,
+        "synced_heroes": [
+          "president_place_q1",
+          "dh_su_pham_tphcm"
+        ],
+        "cache_buster": "20261226a"
+      },
+      "files": [
+        "index.html",
+        "css/style.css",
+        "js/pbr_studio_engine.js",
+        "js/hcmc_viewer.js",
+        "scripts/draco_compress_worker.mjs",
+        "scripts/drive_state.json",
+        "api/world-index.json",
+        "assets/landmarks/president_place_q1.glb",
+        "assets/landmarks/dh_su_pham_tphcm.glb",
+        "README.md",
+        "state/LOCAL_UPGRADE_LOG.json"
+      ]
     }
   ],
   "skipped_with_reason": [
@@ -1379,5 +1413,6 @@
     "tiles_count": 143,
     "publish_size_mb": 884.59,
     "qa_overall_ok": true
-  }
+  },
+  "viewer_version": "3.21"
 }

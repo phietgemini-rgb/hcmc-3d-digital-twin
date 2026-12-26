@@ -275,7 +275,7 @@ function encodePrimitiveDraco(encoderModule, gltf, bin, pr, defaultPosBits = 17)
   encoder.SetSpeedOptions(3, 3);
   encoder.SetAttributeQuantization(encoderModule.POSITION, Math.max(posBits, defaultPosBits));
   if (attrMap.NORMAL !== undefined) encoder.SetAttributeQuantization(encoderModule.NORMAL, 10);
-  if (attrMap.TEXCOORD_0 !== undefined) encoder.SetAttributeQuantization(encoderModule.TEXCOORD_0, 12);
+  if (attrMap.TEXCOORD_0 !== undefined) encoder.SetAttributeQuantization(encoderModule.TEX_COORD, 12);
   if (attrMap.COLOR_0 !== undefined) encoder.SetAttributeQuantization(encoderModule.COLOR, 8);
   encoder.SetEncodingMethod(encoderModule.MESH_EDGEBREAKER_ENCODING);
 
@@ -309,7 +309,7 @@ function encodePrimitiveDraco(encoderModule, gltf, bin, pr, defaultPosBits = 17)
 
 async function processOneFile(encoderModule, job) {
   const { filePath, kind } = job;
-  const maxDim = kind === 'landmark' ? 2048 : 1024;
+  const maxDim = Number(job.maxDim) > 0 ? Number(job.maxDim) : (kind === 'landmark' ? 2048 : 1024);
   const defaultPosBits = kind === 'tile' ? 18 : kind === 'microblock' ? 17 : kind === 'traffic' ? 16 : 15;
 
   const { gltf, bin, origSize } = parseGlb(filePath);

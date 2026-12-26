@@ -1,7 +1,7 @@
 {
   "project": "HCMC_3D_DIGITAL_TWIN",
-  "viewer_engine_version": "5.0.0-pbr-lod3-verified",
-  "generated_at_utc": "2026-12-21T02:46:21.294257+00:00",
+  "viewer_engine_version": "3.21",
+  "generated_at_utc": "2026-12-26T09:10:51Z",
   "origin": {
     "origin_name": "Tâm Quận 1 TP.HCM (Nhà thờ Đức Bà / Bưu điện Trung tâm)",
     "origin_wgs84": {
@@ -796,7 +796,7 @@
     },
     {
       "id": "dh_su_pham_tphcm",
-      "name": "Trường Đại học Sư phạm TP. Hồ Chí Minh (HCMUE — 280 An Dương Vương, Phườ",
+      "name": "Trường Đại học Sư phạm TP.HCM (HCMUE)",
       "ring": "RING_1",
       "tile_id": "T_W01_S01",
       "x": -1827.94,
@@ -2077,7 +2077,7 @@
     },
     {
       "id": "ubnd_tphcm",
-      "name": "Trụ sở HĐND & UBND TP.HCM",
+      "name": "UBND TP.HCM",
       "ring": "RING_1",
       "tile_id": "T_E00_S00",
       "x": 216.3,
@@ -2493,8 +2493,8 @@
     {
       "name": "dh_su_pham_tphcm.glb",
       "url": "./assets/landmarks/dh_su_pham_tphcm.glb",
-      "size": 684880,
-      "size_bytes": 684880
+      "size": 317992,
+      "size_bytes": 317992
     },
     {
       "name": "diamond_plaza.glb",
@@ -2733,8 +2733,8 @@
     {
       "name": "president_place_q1.glb",
       "url": "./assets/landmarks/president_place_q1.glb",
-      "size": 1641512,
-      "size_bytes": 1641512
+      "size": 290508,
+      "size_bytes": 290508
     },
     {
       "name": "quang_truong_trung_tam_thuthiem.glb",

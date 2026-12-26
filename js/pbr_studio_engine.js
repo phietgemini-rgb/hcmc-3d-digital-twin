@@ -403,20 +403,20 @@
     glowCanvas.height = 64;
     const gCtx = glowCanvas.getContext('2d');
     const gGrad = gCtx.createRadialGradient(32, 32, 1, 32, 32, 31);
-    gGrad.addColorStop(0.0, 'rgba(255,255,255,1.0)');
-    gGrad.addColorStop(0.22, 'rgba(255,244,218,0.65)');
-    gGrad.addColorStop(0.55, 'rgba(255,220,160,0.18)');
-    gGrad.addColorStop(1.0, 'rgba(255,200,120,0.0)');
+    gGrad.addColorStop(0.0, 'rgba(255,248,232,0.82)');
+    gGrad.addColorStop(0.24, 'rgba(255,232,190,0.48)');
+    gGrad.addColorStop(0.58, 'rgba(255,204,132,0.14)');
+    gGrad.addColorStop(1.0, 'rgba(255,180,96,0.0)');
     gCtx.fillStyle = gGrad;
     gCtx.fillRect(0, 0, 64, 64);
     const nightGlowTex = new THREE.CanvasTexture(glowCanvas);
     nightGlowTex.encoding = THREE.sRGBEncoding;
 
     const beaconColors = {
-      gold: new THREE.Color(0xffc966),
-      amber: new THREE.Color(0xff9d47),
-      cyan: new THREE.Color(0x52d1ff),
-      crimson: new THREE.Color(0xff5268),
+      gold: new THREE.Color(0xfbbf5a),
+      amber: new THREE.Color(0xf5923d),
+      cyan: new THREE.Color(0x45c4f8),
+      crimson: new THREE.Color(0xf0566b),
     };
     const beaconMats = {
       gold: new THREE.SpriteMaterial({ map: nightGlowTex, color: beaconColors.gold, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0, fog: false }),
@@ -427,19 +427,20 @@
     const nightBeaconGroup = new THREE.Group();
     nightBeaconGroup.name = 'SAIGON_NIGHT_BEACONS';
     nightBeaconGroup.visible = false;
+    // Exact WGS84->local EPSG:32648 beacon coordinates synced with api/world-index.json (v3.21)
     const beaconSpecs = [
-      { x: 2395, y: 465, z: -1620, s: 120, k: 'cyan' },    // Landmark 81 Spire
-      { x: 396,  y: 266, z: 922,   s: 88,  k: 'gold' },    // Bitexco Financial Tower
-      { x: 682,  y: 210, z: 610,   s: 72,  k: 'cyan' },    // Vietcombank Tower
-      { x: 915,  y: 245, z: -185,  s: 78,  k: 'amber' },   // Marina Central Tower
-      { x: 1212.6, y: 117, z: 7.5,   s: 64, k: 'gold' },    // Ba Son Bridge Leaning Pylon Top
-      { x: 1175,   y: 44,  z: -6,    s: 42, k: 'amber' },   // Ba Son Bridge Cables W
-      { x: 1198,   y: 48,  z: 4,     s: 42, k: 'cyan' },    // Ba Son Bridge Cables E
-      { x: 2090.6, y: 24,  z: -698.9, s: 48, k: 'gold' },   // Thu Thiem 1 Bridge
-      { x: 3137.8, y: 26,  z: -2132.4, s: 54, k: 'cyan' },  // Saigon Bridges 1 & 2
-      { x: 5130.2, y: 148, z: 3765.1, s: 66, k: 'gold' },   // Phu My Bridge Pylon East
-      { x: 4797.4, y: 148, z: 3926.8, s: 66, k: 'gold' },   // Phu My Bridge Pylon West
-      { x: 2045, y: 345, z: -180,  s: 85,  k: 'crimson' }, // Empire City Thu Thiem
+      { x: 2479.2, y: 466, z: -1677.6, s: 108, k: 'cyan' },    // Landmark 81 Spire
+      { x: 599.4,  y: 268, z: 875.4,   s: 80,  k: 'gold' },    // Bitexco Financial Tower
+      { x: 717.6,  y: 212, z: 452.8,   s: 66,  k: 'cyan' },    // Vietcombank Tower
+      { x: 982.3,  y: 245, z: -285.5,  s: 72,  k: 'amber' },   // Saigon Marina IFC Ba Son
+      { x: 1151.7, y: 115, z: -15.8,   s: 60,  k: 'gold' },    // Ba Son Bridge Main Pylon
+      { x: 1110.0, y: 46,  z: -24.0,   s: 40,  k: 'amber' },   // Ba Son Bridge Cables W
+      { x: 1192.0, y: 48,  z: -8.0,    s: 40,  k: 'cyan' },    // Ba Son Bridge Cables E
+      { x: 2090.6, y: 26,  z: -698.9,  s: 46,  k: 'gold' },    // Thu Thiem 1 Bridge
+      { x: 3137.9, y: 28,  z: -2132.4, s: 52,  k: 'cyan' },    // Saigon Bridges 1 & 2
+      { x: 5130.2, y: 148, z: 3765.1,  s: 62,  k: 'gold' },    // Phu My Bridge Pylon East
+      { x: 4797.4, y: 148, z: 3926.8,  s: 62,  k: 'gold' },    // Phu My Bridge Pylon West
+      { x: 1499.0, y: 338, z: 1169.3,  s: 76,  k: 'crimson' }, // Empire City Thu Thiem
     ];
     beaconSpecs.forEach(bs => {
       const sp = new THREE.Sprite(beaconMats[bs.k]);
@@ -455,20 +456,20 @@
     let lastNightSlider = 0.38;
 
     // Pre-allocated color scratch objects (Zero per-call GC in updateEnvironment!)
-    const _topNight = new THREE.Color(0x030a18);
+    const _topNight = new THREE.Color(0x050e22);
     const _topDay = new THREE.Color(0x2878cc);
-    const _topGolden = new THREE.Color(0x2e64a8);
-    const _horNight = new THREE.Color(0x0b1c36);
+    const _topGolden = new THREE.Color(0x2a4f8f);
+    const _horNight = new THREE.Color(0x102546);
     const _horDay = new THREE.Color(0xc5e6f8);
-    const _horGolden = new THREE.Color(0xf6be8b);
-    const _gndNight = new THREE.Color(0x050b16);
+    const _horGolden = new THREE.Color(0xf7a96c);
+    const _gndNight = new THREE.Color(0x071020);
     const _gndDay = new THREE.Color(0x7c96ad);
-    const _gndGolden = new THREE.Color(0x7c706a);
+    const _gndGolden = new THREE.Color(0x6d5a54);
     const _sunDay = new THREE.Color(0xfff7e8);
-    const _sunGolden = new THREE.Color(0xffca82);
-    const _waterNight = new THREE.Color(0x071a32);
+    const _sunGolden = new THREE.Color(0xffb86b);
+    const _waterNight = new THREE.Color(0x061830);
     const _waterDay = new THREE.Color(0x164652);
-    const _waterGolden = new THREE.Color(0x284b56);
+    const _waterGolden = new THREE.Color(0x3a3b48);
     const _white = new THREE.Color(0xffffff);
     const _cTop = new THREE.Color();
     const _cHor = new THREE.Color();
@@ -741,44 +742,62 @@
           vec3 riverNightCol = mix(deepRiverNight, nightMidWater, swell * 0.75);
           vec3 baseRiver = mix(riverNightCol, riverDayCol, dayW);
 
-          vec3 nightSkyRefl = mix(vec3(0.010, 0.026, 0.058), uWaterSkyColor * 0.34, 0.42);
-          vec3 daySkyRefl = mix(uWaterSkyColor * 0.54, uWaterSkyColor * 0.84, fresnel);
+          vec3 nightSkyRefl = mix(vec3(0.014, 0.036, 0.078), uWaterSkyColor * 0.42, 0.48);
+          vec3 daySkyRefl = mix(uWaterSkyColor * 0.56, uWaterSkyColor * 0.88, fresnel);
           vec3 skyRefl = mix(nightSkyRefl, daySkyRefl, dayW);
-          vec3 targetWater = mix(baseRiver, skyRefl, fresnel * mix(0.64, 0.84, dayW));
-          gl_FragColor.rgb = mix(gl_FragColor.rgb, targetWater, mix(0.84, 0.68, dayW));
+          // Golden-hour Thu Thiem warm sky wash on Saigon River
+          float goldenAmt = smoothstep(0.42, 0.14, normalize(uWaterSunDir).y) * dayW;
+          vec3 goldenTint = mix(vec3(0.96, 0.56, 0.28), vec3(0.86, 0.42, 0.36), fresnel * 0.55);
+          skyRefl = mix(skyRefl, skyRefl * 0.55 + goldenTint * 0.55, goldenAmt * (0.28 + 0.42 * fresnel));
+          vec3 targetWater = mix(baseRiver, skyRefl, fresnel * mix(0.68, 0.86, dayW));
+          gl_FragColor.rgb = mix(gl_FragColor.rgb, targetWater, mix(0.86, 0.72, dayW));
 
           vec3 sunDirN = normalize(uWaterSunDir);
           vec3 halfV = normalize(sunDirN + viewDirW);
           float ndh = max(dot(waveN, halfV), 0.0);
-          float sunCore = pow(ndh, 190.0);
-          float sunHalo = pow(ndh, 26.0);
-          float sunVis = dayW * (1.0 - uWaterNightFactor * 0.85);
-          vec3 sunSpecTint = mix(vec3(1.0, 0.56, 0.22), vec3(1.0, 0.95, 0.84), smoothstep(0.14, 0.52, sunDirN.y));
-          gl_FragColor.rgb += sunSpecTint * (sunCore * 0.96 + sunHalo * 0.17) * sunVis;
+          float sunCore = pow(ndh, 210.0);
+          float sunHalo = pow(ndh, 24.0);
+          float sunVis = dayW * (1.0 - uWaterNightFactor * 0.78);
+          vec3 sunSpecTint = mix(vec3(1.0, 0.54, 0.20), vec3(1.0, 0.94, 0.82), smoothstep(0.14, 0.52, sunDirN.y));
+          gl_FragColor.rgb += sunSpecTint * (sunCore * 0.78 + sunHalo * (0.16 + 0.08 * goldenAmt)) * sunVis;
 
-          if (uWaterNightFactor > 0.08) {
-            float nightStr = smoothstep(0.08, 0.45, uWaterNightFactor);
-            float sparkleOrg = pow(clamp(fineR * 0.68 + swell * 0.38, 0.0, 1.0), 2.8);
-            float softOrganic = mix(0.24, 0.26 + sparkleOrg * 0.95, max(macroFadeF, 0.22));
+          if (uWaterNightFactor > 0.06) {
+            float nightStr = smoothstep(0.06, 0.42, uWaterNightFactor);
+            float sparkleOrg = pow(clamp(fineR * 0.65 + swell * 0.42, 0.0, 1.0), 2.4);
+            float softOrganic = mix(0.28, 0.30 + sparkleOrg * 0.88, max(macroFadeF, 0.26));
 
-            float q1Shore = exp(-abs(wpF.x - 920.0) * 0.0020) * smoothstep(2300.0, 850.0, abs(wpF.y - 450.0));
-            float ttShore = exp(-abs(wpF.x - 1380.0) * 0.0018) * smoothstep(2300.0, 850.0, abs(wpF.y - 350.0));
-            float bridgeGlow = exp(-abs(wpF.y) * 0.0075) * 0.85
-              + exp(-abs(wpF.y + 700.0) * 0.0068) * 0.72
-              + exp(-abs(wpF.y + 2132.0) * 0.0058) * 0.65
-              + exp(-abs(wpF.y - 3845.0) * 0.0052) * 0.75;
-            float shoreMask = clamp(q1Shore * 0.98 + ttShore * 0.68 + bridgeGlow * 0.88, 0.0, 1.45);
+            float q1Shore = exp(-abs(wpF.x - 920.0) * 0.0019) * smoothstep(2400.0, 750.0, abs(wpF.y - 450.0));
+            float ttShore = exp(-abs(wpF.x - 1380.0) * 0.0017) * smoothstep(2400.0, 750.0, abs(wpF.y - 350.0));
+            float bridgeGlow = exp(-abs(wpF.y + 16.0) * 0.0068) * 0.98
+              + exp(-abs(wpF.y + 699.0) * 0.0062) * 0.88
+              + exp(-abs(wpF.y + 2132.0) * 0.0056) * 0.72
+              + exp(-abs(wpF.y - 3846.0) * 0.0050) * 0.78;
+            float shoreMask = clamp(q1Shore * 1.02 + ttShore * 0.74 + bridgeGlow * 0.92, 0.0, 1.55);
+
+            // Focused Hero reflections rippled by FBM v6 waves (Landmark 81, Bitexco, Marina IFC, Ba Son, Empire City)
+            float rippleX = (swell - 0.5) * 95.0 + (fineR - 0.5) * 32.0;
+            float rL81 = exp(-pow((wpF.x - 2479.2 + rippleX) / 290.0, 2.0) - pow((wpF.y + 1677.6) / 680.0, 2.0));
+            float rBitexco = exp(-pow((wpF.x - 910.0 + rippleX) / 280.0, 2.0) - pow((wpF.y - 875.4) / 460.0, 2.0));
+            float rBaSon = exp(-pow((wpF.x - 1151.7 + rippleX) / 240.0, 2.0) - pow((wpF.y + 15.8) / 360.0, 2.0));
+            float rMarina = exp(-pow((wpF.x - 1050.0 + rippleX) / 220.0, 2.0) - pow((wpF.y + 285.5) / 380.0, 2.0));
+            float rEmpire = exp(-pow((wpF.x - 1340.0 + rippleX) / 230.0, 2.0) - pow((wpF.y - 1169.3) / 420.0, 2.0));
+
+            vec3 heroRefl =
+              vec3(0.32, 0.76, 1.00) * (rL81 * 0.22 + rMarina * 0.14) +
+              vec3(1.00, 0.72, 0.30) * (rBitexco * 0.18 + rBaSon * 0.20) +
+              vec3(0.95, 0.44, 0.46) * (rEmpire * 0.12);
+            gl_FragColor.rgb += heroRefl * (nightStr * softOrganic * (0.55 + 0.75 * fresnel));
 
             float hueMix = clamp(wFbm3(wpF * 0.015 + vec2(1.9, 6.4)), 0.0, 1.0);
-            vec3 warmCity = mix(vec3(1.0, 0.70, 0.32), vec3(0.95, 0.36, 0.45), smoothstep(0.65, 0.92, hueMix));
-            vec3 coolCity = vec3(0.32, 0.72, 1.0);
+            vec3 warmCity = mix(vec3(1.0, 0.70, 0.32), vec3(0.95, 0.38, 0.45), smoothstep(0.65, 0.92, hueMix));
+            vec3 coolCity = vec3(0.30, 0.72, 1.0);
             vec3 cityTint = mix(coolCity, warmCity, smoothstep(0.25, 0.75, swell));
-            gl_FragColor.rgb += cityTint * (nightStr * shoreMask * softOrganic * (0.048 + 0.088 * fresnel));
+            gl_FragColor.rgb += cityTint * (nightStr * shoreMask * softOrganic * (0.056 + 0.105 * fresnel));
 
             vec3 moonDir = normalize(vec3(-0.35, 0.42, -0.55));
             vec3 moonHalf = normalize(moonDir + viewDirW);
             float moonSpec = pow(max(dot(waveN, moonHalf), 0.0), 84.0) * 0.16
-              + pow(max(dot(waveN, moonHalf), 0.0), 18.0) * 0.025;
+              + pow(max(dot(waveN, moonHalf), 0.0), 18.0) * 0.028;
             gl_FragColor.rgb += vec3(0.45, 0.66, 0.98) * (nightStr * moonSpec * (0.55 + 0.45 * softOrganic));
           }
         }
@@ -3061,11 +3080,11 @@
       skyShaderUniforms.uNightFactor.value = effNight;
 
       // Giữ thân nhà bê tông không xám bệt vào ban đêm, vẫn giữ kính cao ốc phản chiếu bầu trời đêm
-      Object.keys(sharedWallMats).forEach(arch => {
+      sharedWallMats && Object.keys(sharedWallMats).forEach(arch => {
         const cfg = ARCH_METRICS[arch];
         const wm = sharedWallMats[arch];
         if (!cfg || !wm) return;
-        const nightEnvFloor = arch === 'modern_tower' ? 0.62 : 0.32;
+        const nightEnvFloor = arch === 'modern_tower' ? 0.68 : 0.40;
         wm.envMapIntensity = cfg.env * (nightEnvFloor + (1.0 - nightEnvFloor) * skyWeight);
       });
       sharedRoofPool.concrete.envMapIntensity = 0.62 * (0.32 + 0.68 * skyWeight);
@@ -3093,17 +3112,17 @@
       trafficNightUniform.value = eff;
       waterUniforms.uWaterNightFactor.value = eff;
       skyShaderUniforms.uNightFactor.value = eff;
-      const beaconShow = !!graphicsOptions.atmosphereSky && eff > 0.12;
+      const beaconShow = !!graphicsOptions.atmosphereSky && eff > 0.10;
       nightBeaconGroup.visible = beaconShow;
       if (beaconShow) {
-        const bAlpha = Math.max(0, Math.min(1, (eff - 0.12) / 0.88)) * 0.82;
+        const bAlpha = Math.max(0, Math.min(1, (eff - 0.10) / 0.90)) * 0.58;
         Object.values(beaconMats).forEach(bm => { bm.opacity = bAlpha; });
       }
       return eff;
     }
 
     // 8B. Real-Time Multimodal Traffic & Saigon Streetlight/Signal Network (GPU InstancedMesh + Distance-Adaptive Zero-GC Tick)
-    const ASSET_VER = '20261215b';
+    const ASSET_VER = '20261226a';
     const cityLifeGroup = new THREE.Group();
     cityLifeGroup.name = 'SAIGON_CITY_LIFE_INSTANCED';
     scene.add(cityLifeGroup);

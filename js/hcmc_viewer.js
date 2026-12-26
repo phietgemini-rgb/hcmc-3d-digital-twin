@@ -71,11 +71,11 @@
 
     if (hudHintEl) {
       if (deviceProfile.input === 'touch') {
-        hudHintEl.textContent = '1 ngón: Xoay · 2 ngón: Trượt & Zoom · Chạm đúp: Bay tới';
+        hudHintEl.textContent = '1 ngón xoay · 2 ngón zoom · Đúp: Bay';
       } else if (deviceProfile.input === 'hybrid') {
-        hudHintEl.textContent = 'Cảm ứng 1-2 ngón hoặc Chuột · Nhấp đúp: Bay tới · WASD';
+        hudHintEl.textContent = 'Kéo xoay · Cuộn zoom · Đúp: Bay';
       } else {
-        hudHintEl.textContent = 'Kéo trái: Xoay · Kéo phải: Trượt · Cuộn: Zoom · Nhấp đúp: Bay tới';
+        hudHintEl.textContent = 'Kéo xoay · Phải trượt · Cuộn zoom';
       }
     }
   }
@@ -1353,20 +1353,21 @@
     });
   }
 
-  // Frustum-cone priority weighting: items in front of camera stream in ~2x faster!
+  // Frustum-cone priority weighting (v3.21): tiles directly in camera sightline load ~2.1x faster!
   function viewWeightedDist(cx, cz) {
     const dx = cx - camState.goalTarget.x;
     const dz = cz - camState.goalTarget.z;
     const d = Math.hypot(dx, dz);
-    if (d < 400) return d * 0.5;
+    if (d < 420) return d * 0.42;
     const fx = -Math.sin(camState.yaw);
     const fz = -Math.cos(camState.yaw);
     const vx = cx - camera.position.x;
     const vz = cz - camera.position.z;
     const vLen = Math.hypot(vx, vz) || 1;
     const dot = (vx * fx + vz * fz) / vLen;
-    if (dot > 0.25) return d * 0.62;
-    if (dot < -0.10) return d * 1.42;
+    if (dot > 0.48) return d * 0.48;
+    if (dot > 0.16) return d * 0.72;
+    if (dot < -0.15) return d * 1.65;
     return d;
   }
 
@@ -2667,15 +2668,16 @@
     'landmark_81', 'bitexco_financial_tower', 'cau_ba_son', 'saigon_marina_ifc',
     'nha_tho_duc_ba', 'cho_ben_thanh', 'dinh_doc_lap', 'ubnd_tphcm',
     'nha_hat_thanh_pho', 'buu_dien_trung_tam', 'vietcombank_tower',
-    'saigon_centre_takashimaya', 'ben_nha_rong', 'cau_thu_thiem',
-    'tan_son_nhat_airport', 'grand_marina_saigon', 'the_metropole_thu_thiem',
-    'sunwah_pearl', 'diamond_plaza', 'vinhomes_golden_river',
+    'saigon_centre_takashimaya', 'ben_nha_rong', 'cau_thu_thiem_1',
+    'tansonnhhat_airfield_full', 'empire_city_mua_88', 'the_metropole_thuthiem',
+    'sunwah_pearl', 'diamond_plaza', 'president_place_q1',
   ]);
 
   function formatShortLandmarkLabel(rawName) {
     let s = String(rawName || '').replace(/^LM\s+/i, '').trim();
+    if (/Trụ sở HĐND.*UBND/i.test(s)) return 'UBND TP.HCM';
     s = s.split(/\s*[—–(]/)[0].trim();
-    if (s.length > 24) s = s.slice(0, 23).trim() + '…';
+    if (s.length > 22) s = s.slice(0, 21).trim() + '…';
     return s || rawName;
   }
 
@@ -2763,9 +2765,9 @@
     const rightEdge = panelOpen ? (w - 344 - safeEdgeX) : (w - safeEdgeX);
     const streamActive = streamProgressWrap && !streamProgressWrap.hidden;
     const topLimit = deviceProfile.isMobile ? (streamActive ? 108 : 88) : (streamActive ? 114 : 94);
-    const bottomLimit = deviceProfile.isMobile ? (h - 104) : (h - 82);
-    const gapX = deviceProfile.isMobile ? 12 : 16;
-    const gapY = deviceProfile.isMobile ? 12 : 14;
+    const bottomLimit = deviceProfile.isMobile ? (h - 134) : (h - 86);
+    const gapX = deviceProfile.isMobile ? 14 : 18;
+    const gapY = deviceProfile.isMobile ? 14 : 16;
 
     for (let i = 0; i < labelItems.length; i++) {
       const item = labelItems[i];
@@ -3165,7 +3167,7 @@
     hemiLight.color.setHex(goldenBlend > 0.25 ? 0xfde68a : 0xd4ecff).lerp(_tmpSky, 1.0 - goldenBlend * 0.45);
     hemiLight.groundColor.setHex(dayFactor > 0.3 ? 0x3b4858 : 0x0f172a);
     sunLight.color.setHSL(0.08 + dayFactor * 0.035, 0.54 - dayFactor * 0.40, 0.72 + dayFactor * 0.22);
-    renderer.toneMappingExposure = 0.93 + (1.0 - dayFactor) * 0.14 + goldenBlend * 0.05;
+    renderer.toneMappingExposure = 0.94 + (1.0 - dayFactor) * 0.11 + goldenBlend * 0.04;
 
     sunDirOffset.set(
       sunAzim * 2250,
@@ -3237,10 +3239,19 @@
     });
   });
 
-  // Quick Jump Destinations in Bottom Dock
+  // Quick Landmarks Tour Destinations in Bottom Dock (supports optional yaw/pitch)
   document.querySelectorAll('.dock-jump-btn').forEach(btn => {
     btn.addEventListener('click', () => {
-      flyTo(Number(btn.dataset.x), Number(btn.dataset.z), Number(btn.dataset.dist) || 1050, Number(btn.dataset.y) || 20, 0.46);
+      const optYaw = btn.dataset.yaw !== undefined ? Number(btn.dataset.yaw) : undefined;
+      const optPitch = btn.dataset.pitch !== undefined ? Number(btn.dataset.pitch) : 0.46;
+      flyTo(
+        Number(btn.dataset.x),
+        Number(btn.dataset.z),
+        Number(btn.dataset.dist) || 1050,
+        Number(btn.dataset.y) || 20,
+        optPitch,
+        optYaw
+      );
     });
   });
 

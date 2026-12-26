@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#080f1a">
-  <meta name="description" content="Bản Sao Số 3D TP. Hồ Chí Minh tương tác thời gian thực với 143 ô quy hoạch (572 km²), 341 tiểu ô LOD3 PBR và 122 công trình nổi bật.">
+  <meta name="description" content="Bản Sao Số 3D TP. Hồ Chí Minh v3.21 tương tác thời gian thực với 143 ô quy hoạch (572 km²), 341 tiểu ô LOD3 PBR và 123 công trình biểu tượng.">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <title>TP.HCM 3D · Bản Sao Số Kiến Trúc Đô Thị</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230a1626'/><rect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%2338bdf8' stroke-opacity='0.45' stroke-width='2'/><text x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='21' fill='%23e2f1ff'>HCM</text></svg>">
-  <link rel="stylesheet" href="./css/style.css?v=20261225b">
+  <link rel="stylesheet" href="./css/style.css?v=20261226a">
 </head>
 <body>
   <main id="viewport-container" aria-label="Khung cảnh 3D TP.HCM"></main>
@@ -23,7 +23,7 @@
         <div class="identity-text">
           <div class="title-row">
             <h1>TP.HCM <span>3D</span></h1>
-            <span class="ver-pill" title="Phiên bản đồ họa v3.19">v3.19</span>
+            <span class="ver-pill" title="Phiên bản đồ họa v3.21">v3.21</span>
             <span id="device-badge" class="device-pill" title="Chế độ thiết bị tự động nhận diện">PC</span>
           </div>
           <p id="subtitle-status">Đang khởi tạo không gian 3D…</p>
@@ -131,7 +131,7 @@
         <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
         <span>Nắng trong</span>
       </button>
-      <button class="dock-mood-btn mood-sunset" data-minutes="1000" data-fog="11" data-night="34" type="button" title="Hoàng hôn Sông SG 16:40 (Phím 3)">
+      <button class="dock-mood-btn mood-sunset" data-minutes="1055" data-fog="12" data-night="48" type="button" title="Hoàng hôn Thủ Thiêm 17:35 (Phím 3)">
         <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 10V2m-7.07 8.93 1.41 1.41M19.07 10.93l-1.41 1.41M2 18h20M8 18a4 4 0 0 1 8 0M6 22h12"/></svg>
         <span>Hoàng hôn</span>
       </button>
@@ -143,12 +143,12 @@
 
     <div class="island-divider desktop-tablet-only" aria-hidden="true"></div>
 
-    <div class="dock-group jump-group desktop-tablet-only" role="group" aria-label="Điểm đến nổi bật">
-      <button class="dock-jump-btn" data-x="820" data-z="460" data-dist="1220" data-y="26" type="button">Bạch Đằng</button>
-      <button class="dock-jump-btn" data-x="250" data-z="420" data-dist="1050" data-y="22" type="button">Quận 1</button>
-      <button class="dock-jump-btn" data-x="2395" data-z="-1620" data-dist="980" data-y="110" type="button">Landmark 81</button>
-      <button class="dock-jump-btn" data-x="1480" data-z="120" data-dist="1180" data-y="20" type="button">Thủ Thiêm</button>
-      <button class="dock-jump-btn" data-x="-4300" data-z="-4480" data-dist="1850" data-y="18" type="button">Tân Sơn Nhất</button>
+    <div class="dock-group jump-group" role="group" aria-label="Quick Landmarks Tour">
+      <button class="dock-jump-btn" data-x="680" data-z="480" data-dist="1150" data-y="28" data-yaw="0.68" data-pitch="0.44" type="button" title="Bến Bạch Đằng – Quận 1">Bạch Đằng</button>
+      <button class="dock-jump-btn" data-x="2479" data-z="-1678" data-dist="1080" data-y="118" data-yaw="-0.55" data-pitch="0.42" type="button" title="Landmark 81 – Vinhomes Central Park">Landmark 81</button>
+      <button class="dock-jump-btn" data-x="1152" data-z="-16" data-dist="960" data-y="36" data-yaw="0.72" data-pitch="0.44" type="button" title="Cầu Ba Son – Thủ Thiêm">Ba Son</button>
+      <button class="dock-jump-btn" data-x="-103" data-z="801" data-dist="760" data-y="20" data-yaw="0.52" data-pitch="0.48" type="button" title="Chợ Bến Thành – Trung tâm Quận 1">Bến Thành</button>
+      <button class="dock-jump-btn" data-x="-4675" data-z="-4300" data-dist="1850" data-y="22" data-yaw="0.55" data-pitch="0.52" type="button" title="Cảng hàng không Tân Sơn Nhất">Tân Sơn Nhất</button>
     </div>
   </nav>
 
@@ -266,7 +266,7 @@
         <div class="preset-grid">
           <button class="preset-btn" data-minutes="370" data-fog="14" data-night="12" type="button"><strong>Bình minh</strong><small>06:10 · Sương sớm</small></button>
           <button class="preset-btn active" data-minutes="570" data-fog="8" data-night="12" type="button"><strong>Nắng Sài Gòn</strong><small>09:30 · Trong trẻo</small></button>
-          <button class="preset-btn" data-minutes="1000" data-fog="11" data-night="34" type="button"><strong>Hoàng hôn Sông SG</strong><small>16:40 · Phản chiếu</small></button>
+          <button class="preset-btn" data-minutes="1055" data-fog="12" data-night="48" type="button"><strong>Hoàng hôn Thủ Thiêm</strong><small>17:35 · Phản chiếu</small></button>
           <button class="preset-btn" data-minutes="1230" data-fog="18" data-night="95" type="button"><strong>Đêm CBD Lên Đèn</strong><small>20:30 · Rực sáng</small></button>
         </div>
 
@@ -407,10 +407,10 @@
     </div>
   </div>
 
-  <script src="./js/vendor/three.min.js?v=20261225b"></script>
-  <script src="./js/vendor/GLTFLoader.js?v=20261225b"></script>
-  <script src="./js/vendor/DRACOLoader.js?v=20261225b"></script>
-  <script src="./js/pbr_studio_engine.js?v=20261225b"></script>
-  <script src="./js/hcmc_viewer.js?v=20261225b"></script>
+  <script src="./js/vendor/three.min.js?v=20261226a"></script>
+  <script src="./js/vendor/GLTFLoader.js?v=20261226a"></script>
+  <script src="./js/vendor/DRACOLoader.js?v=20261226a"></script>
+  <script src="./js/pbr_studio_engine.js?v=20261226a"></script>
+  <script src="./js/hcmc_viewer.js?v=20261226a"></script>
 </body>
 </html>
